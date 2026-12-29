@@ -1,59 +1,140 @@
+<img src="assets/icon.svg" width="72" height="72" alt="Luma icon">
+
 # Luma
 
-**A modern calendar for Deepin Linux.**
+**A modern calendar for Deepin.**
 
-Luma is a lightweight, good-looking calendar written in Python with **GTK 4** and **libadwaita**, designed to fit seamlessly into the Deepin Desktop Environment while staying usable on any GTK4 desktop. It syncs with your online calendars over **CalDAV**, supports read-only **.ics subscriptions**, handles **recurring events** properly, and follows your system's accent colour and dark/light preference automatically.
+Luma is a clean, fast calendar application for Deepin 25 and Treeland
+(Wayland). It is written in Python with Qt 6 (PyQt6) and uses the Deepin
+"chameleon" style, so it blends into the desktop theme, accent color and
+dark mode.
+
+It works with CalDAV servers (Google, Infomaniak and others), subscribes
+to ICS feeds, manages events and tasks, and sends reminders.
 
 ## Features
 
-**Four views, one date model**
-- **Month** grid with drag-and-drop between days and a clickable “+N” overflow popover.
-- **Week** and **Day** time grids (1440 px) with column layout for overlapping events, vertical drag to move, edge handles to resize, and an all-day band.
-- **Agenda**: a rolling 30-day list, grouped by day, with multi-day events repeated on every day they cover.
+### Views
 
-**Real online sync**
-- **CalDAV** accounts (Google, Infomaniak, Nextcloud, Radicale…) with two-way sync.
-- Read-only **.ics subscriptions** (public holidays, school calendars, feeds…).
-- Per-calendar visibility and enable/disable toggles, local renaming, and per-category colouring.
-- Range-bounded server queries (`date_search`) so syncing stays fast on big accounts.
+- **Today** — a dashboard with the events of the day, the tasks of the
+  day, overdue tasks and the week, in four cards.
+- **Month** — the classic month grid, with event pills.
+- **Week** and **Day** — the hours and the events, with drag and drop.
+- **Agenda** — the next events in a readable list.
+- **Tasks** — CalDAV tasks (VTODO), grouped by date: overdue, today,
+  tomorrow, next 7 days, later, no date and done.
 
-**Recurrence done right (RFC 5545)**
-- `RRULE`, `EXDATE` and per-occurrence overrides (`RECURRENCE-ID`) fully supported.
-- Edit **this occurrence**, **all occurrences**, or **this and following** — with the correct scope prompt on drag and resize.
-- Series anchors are preserved when you edit an occurrence, and unknown `RRULE` parts (`INTERVAL`, `BYDAY`, `COUNT`…) survive round-trips instead of being silently truncated.
-- Local timezone (IANA, DST-aware) and exclusive `DTEND` for all-day events, with `VTIMEZONE` blocks generated on demand.
+### Events and tasks
 
-**Organisation**
-- Colour-coded **categories** (rubriques) that map onto calendars.
-- Reminders (30 min / 1 h / 1 day before) delivered by a background **daemon** that also expands recurring events.
-- Full-text search across the visible range, with jump-to-result.
+- Create, edit, duplicate and delete events and tasks.
+- Repeating series (daily, weekly, monthly, yearly, exceptions and
+  modified occurrences).
+- Categories, priorities, reminders, all-day events and multi-day events.
+- Task due dates with an optional time, set with two counters.
+- Sub-tasks under their parent task.
+- Check a task straight from the list or from the Today page.
+- Offline changes go to the server on the next sync.
+- Edit conflicts keep the server version and save a local copy.
+- `Ctrl+Z` brings back the last deleted task.
 
-**Deepin integration**
-- Accent colour and dark mode read live from the DDE portal / `org.deepin.dde.Appearance1`, with graceful fallbacks on other desktops.
-- A **dynamic day icon** regenerated each morning, so the taskbar/dock shows today’s date.
-- Keyboard shortcuts for views, navigation and “today”.
+### Quick add
 
-**Built to not lose your data**
-- Atomic JSON writes with rotation and recovery from a corrupted cache.
-- Stable calendar IDs derived from URLs (never from server ordering).
-- Deletion tombstones so removed events don’t resurrect on the next sync.
-- Offline-safe merge: events created while disconnected are kept, not overwritten.
-- Passwords stored in the system keyring (**libsecret**), with a `0600` file fallback.
+- Type a phrase such as "Lunch tomorrow 12h" and Luma creates the event,
+  with a preview and a calendar choice.
+- `Ctrl+Alt+N` opens quick add from the main window.
 
-**Internationalisation**
-- gettext-based, with a language selector in Settings and 9 locales declared (French shipped; others welcome via pull request).
+### Synchronization
 
-## Tech stack
+- CalDAV accounts, with calendars and categories.
+- ICS subscriptions by URL.
+- Sync period in days (past and future), background sync and a sync
+  interval.
+- Passwords in the system keyring through `secret-tool`, with a private
+  file fallback (`0600`).
+- Daily backup of the config and caches, with the last three copies kept.
 
-- **Python 3** · **GTK 4** · **libadwaita**
-- [`python-caldav`](https://pypi.org/project/caldav/) + [`icalendar`](https://pypi.org/project/icalendar/) for sync and iCalendar parsing
-- `python-dateutil` for recurrence expansion
-- Clean internal separation: `recurrence.py` and `ical.py` are pure, network-free, unit-tested modules; `crud_mixin.py` shares one CRUD implementation across all four views; `events_store.py` / `storage.py` / `secrets_store.py` own persistence and security.
+### Reminders
 
-## Status
+- Reminders 5, 10 or 15 minutes before an event.
+- Task reminders at the due time.
+- Snooze for 5, 10, 15 or 30 minutes.
+- Morning summary of the events and tasks of the day.
+- Switches to turn calendar and task notifications on or off.
+- Click "Open" on a notification to bring Luma to the front, or to start
+  it when the window is closed.
+- The reminder service starts with the session.
 
-Luma is a personal project by **CoatiMundi**, packaged as a `.deb` for Deepin. Contributions, translations and bug reports are very welcome.
+### Interface
+
+- Six themes: auto, light, dark, Coati, Pro and Glass. Glass uses real
+  background blur on X11 (KWin) and on Treeland (DTK).
+- Follows the system font and the system font size. The size can also be
+  chosen in pixels in the settings.
+- Calendar scale setting (100, 90, 80 or 70 % of the text size).
+- Compact six-week mini calendar in the sidebar.
+- Two-column Settings page with an appearance gallery.
+- Search that ignores accents.
+- Eight languages: English, French, Spanish, German, Japanese,
+  Portuguese, Thai and Chinese.
+- `luma://` links to open a day, today, or to snooze a reminder.
+- One instance only: a second launch sends its request to the open window.
+
+### Deepin dock widget
+
+Luma ships a dock widget for `dde-shell` (Deepin 25). It shows a Luma
+clock, a month calendar and the next events. See
+[`dock-plugin/README.md`](dock-plugin/README.md) for details.
+
+## Installation
+
+### Install the .deb package
+
+```bash
+sudo dpkg -i coati-luma_*.deb
+sudo apt install -f
+```
+
+The package depends on:
+
+- `python3-pyqt6`, `python3-pyqt6.qtsvg`
+- `dde-qt6integration`, `qt6-wayland`
+- `python3-lxml`, `python3-requests`, `python3-vobject`
+- `python3-tz`, `python3-tzlocal`
+- `libnotify-bin`, `xdg-utils`
+
+Recommended: `libsecret-tools` (keyring) and `desktop-file-utils`.
+
+### Run from source
+
+```bash
+PYTHONPATH=src python3 src/main.py
+```
+
+The CalDAV libraries (`caldav`, `icalendar`, `dateutil`, `pytz`,
+`recurring_ical_events`, `x_wr_timezone`) are bundled in `vendor/`, so no
+extra Python package is needed for them.
 
 
-*** INFORMATION : Application designed specifically for Deepin Linux. Use on other Linux distributions is not guaranteed. ***
 
+## Project layout
+
+```
+src/          Application source (Qt 6 / PyQt6)
+src/ui/       Widgets, helpers and themes (QSS)
+src/modules/  Fonts, icons, Deepin integration and other modules
+src/data/     Desktop file and images
+assets/       Sidebar SVG icons
+po/           Translation sources
+vendor/       Bundled Python libraries
+dock-plugin/  Deepin dock widget (dde-shell, QML)
+debian/       Debian packaging
+build_deb.sh  Build the .deb package
+check.sh      Checks before a build
+changelog-GITHUB.txt  Release notes
+```
+
+## Links
+
+- Website: https://coatimundi.app/luma
+- Changelog: [`changelog-GITHUB.txt`](changelog-GITHUB.txt)
+- Dock widget: [`dock-plugin/README.md`](dock-plugin/README.md)
