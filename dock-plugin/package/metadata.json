@@ -1,9 +1,0 @@
-{
-    "Plugin": {
-        "Version": "1.0",
-        "Id": "org.coati.luma.dock",
-        "Url": "main.qml",
-        "Parent": "org.deepin.ds.dock",
-        "Category": "DDE"
-    }
-}
