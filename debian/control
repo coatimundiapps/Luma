@@ -1,0 +1,33 @@
+Source: coati-luma
+Section: utils
+Priority: optional
+Maintainer: David Tavares <david@coatimundi.app>
+Build-Depends: debhelper-compat (= 13), dh-python, python3-all
+Rules-Requires-Root: no
+Standards-Version: 4.7.2
+Homepage: https://coatimundi.app/luma
+
+Package: coati-luma
+Architecture: all
+Depends: ${python3:Depends}, ${misc:Depends},
+ python3,
+ python3-pyqt6,
+ python3-pyqt6.qtsvg,
+ dde-qt6integration,
+ qt6-wayland,
+ python3-lxml,
+ python3-requests,
+ python3-vobject,
+ python3-tz,
+ python3-tzlocal,
+ libnotify-bin,
+ xdg-utils
+Recommends: libsecret-tools, desktop-file-utils
+Description: A modern calendar for Deepin
+ Luma is a modern, clean calendar application, developed in
+ Python with Qt 6 (PyQt6) and the Deepin chameleon style. It supports
+ CalDAV synchronization (Google, Infomaniak...) and integrates
+ seamlessly with the Deepin theme and Treeland (Wayland).
+ .
+ It includes a reminders daemon (notifications) launched
+ automatically at session startup and a widget for the Deepin dock.

@@ -1,0 +1,8 @@
+#!/bin/sh
+set -e
+
+# La désactivation de l'unité utilisateur luma-reminder.service est faite par
+# dh_installsystemduser : aucune boucle loginctl n'est nécessaire.
+
+#DEBHELPER#
+exit 0

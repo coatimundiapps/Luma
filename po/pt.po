@@ -1,0 +1,1485 @@
+msgid ""
+msgstr ""
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:35+0100\n"
+"Language: pt\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: src/account_dialog.py:29
+msgid "Ajouter un compte CalDAV"
+msgstr "Adicionar conta CalDAV"
+
+#: src/account_dialog.py:36 src/edit_account_dialog.py:31
+msgid "NOM DU COMPTE"
+msgstr "NOME DA CONTA"
+
+#: src/account_dialog.py:40
+msgid "Ex: Infomaniak - Perso"
+msgstr "Ex: Infomaniak - Pessoal"
+
+#: src/account_dialog.py:48
+msgid "URL DU SERVEUR CALDAV"
+msgstr "URL DO SERVIDOR CALDAV"
+
+#: src/account_dialog.py:52
+msgid "https://sync.infomaniak.com/"
+msgstr "https://sync.infomaniak.com/"
+
+#: src/account_dialog.py:60
+msgid "IDENTIFIANTS"
+msgstr "CREDENCIAIS"
+
+#: src/account_dialog.py:65
+msgid "Nom d'utilisateur (ex: AB12345)"
+msgstr "Nome de usuário (ex: AB12345)"
+
+#: src/account_dialog.py:71
+msgid "Mot de passe d'application"
+msgstr "Senha de aplicativo"
+
+#: src/account_dialog.py:78 src/edit_account_dialog.py:53
+msgid ""
+"Trousseau système indisponible : le mot de passe est stocké dans un fichier "
+"privé (droits 0600). Installez libsecret-tools pour utiliser le trousseau."
+msgstr ""
+"Chaveiro do sistema indisponível: a palavra-passe é guardada num ficheiro "
+"privado (permissões 0600). Instale libsecret-tools para usar o chaveiro."
+
+#: src/account_dialog.py:87 src/add_category_dialog.py:77
+#: src/calendar_view.py:318 src/edit_account_dialog.py:61
+#: src/edit_calendar_dialog.py:42 src/edit_category_dialog.py:78
+#: src/event_dialog.py:417 src/event_view_dialog.py:141
+#: src/event_view_dialog.py:170 src/quick_add_dialog.py:60
+#: src/subscribe_ical_dialog.py:69 src/task_dialog.py:118 src/tasks_page.py:684
+#: src/views_drag.py:127 src/views_drag.py:333
+msgid "Annuler"
+msgstr "Cancelar"
+
+#: src/account_dialog.py:92
+msgid "Ajouter"
+msgstr "Adicionar"
+
+#: src/add_category_dialog.py:25
+msgid "Nouvelle catégorie"
+msgstr "Nova categoria"
+
+#: src/add_category_dialog.py:29 src/edit_category_dialog.py:30
+msgid "NOM"
+msgstr "NOME"
+
+#: src/add_category_dialog.py:31
+msgid "Ex: Famille, Loisirs..."
+msgstr "Ex: Família, Lazer..."
+
+#: src/add_category_dialog.py:34 src/edit_category_dialog.py:35
+msgid "COULEUR"
+msgstr "COR"
+
+#: src/add_category_dialog.py:81 src/quick_add_dialog.py:64
+#: src/task_dialog.py:120
+msgid "Créer"
+msgstr "Criar"
+
+#: src/agenda_view.py:94
+msgid "30 prochains jours"
+msgstr "Próximos 30 dias"
+
+#: src/agenda_view.py:96 src/views.py:137
+msgid "avr."
+msgstr "abr."
+
+#: src/agenda_view.py:96 src/views.py:137
+msgid "févr."
+msgstr "fev."
+
+#: src/agenda_view.py:96 src/views.py:137
+msgid "janv."
+msgstr "jan."
+
+#: src/agenda_view.py:96 src/agenda_view.py:137 src/views.py:137
+#: src/views.py:145
+msgid "juin"
+msgstr "junho"
+
+#: src/agenda_view.py:96 src/agenda_view.py:137 src/views.py:137
+#: src/views.py:145
+msgid "mai"
+msgstr "maio"
+
+#: src/agenda_view.py:96 src/agenda_view.py:137 src/views.py:137
+#: src/views.py:145
+msgid "mars"
+msgstr "março"
+
+#: src/agenda_view.py:97 src/agenda_view.py:138 src/views.py:138
+#: src/views.py:146
+msgid "août"
+msgstr "agosto"
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "déc."
+msgstr "dez."
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "juil."
+msgstr "jul."
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "nov."
+msgstr "nov."
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "oct."
+msgstr "out."
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "sept."
+msgstr "set."
+
+#: src/agenda_view.py:124
+msgid "Aucun événement à venir dans cette période"
+msgstr "Nenhum evento futuro neste período"
+
+#: src/agenda_view.py:137 src/views.py:145
+msgid "avril"
+msgstr "abril"
+
+#: src/agenda_view.py:137 src/views.py:145
+msgid "février"
+msgstr "fevereiro"
+
+#: src/agenda_view.py:137 src/views.py:145
+msgid "janvier"
+msgstr "janeiro"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "décembre"
+msgstr "dezembro"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "juillet"
+msgstr "julho"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "novembre"
+msgstr "novembro"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "octobre"
+msgstr "outubro"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "septembre"
+msgstr "setembro"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Dimanche"
+msgstr "Domingo"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Jeudi"
+msgstr "Quinta-feira"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Lundi"
+msgstr "Segunda-feira"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Mardi"
+msgstr "Terça-feira"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Mercredi"
+msgstr "Quarta-feira"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Samedi"
+msgstr "Sábado"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Vendredi"
+msgstr "Sexta-feira"
+
+#. (le bloc de la barre de recherche est déplacé plus bas, après view_menu)
+#. 1. Widget de gauche : Bouton "Aujourd'hui"
+#: src/agenda_view.py:142 src/settings_page.py:396 src/tasks_page.py:86
+#: src/tasks_page.py:221 src/today_view.py:72 src/window.py:213
+#: src/window.py:374
+msgid "Aujourd'hui"
+msgstr "Hoje"
+
+#: src/agenda_view.py:144 src/tasks_page.py:222
+msgid "Demain"
+msgstr "Amanhã"
+
+#: src/agenda_view.py:159
+msgid "événement"
+msgstr "evento"
+
+#: src/agenda_view.py:159
+msgid "événements"
+msgstr "eventos"
+
+#: src/agenda_view.py:193 src/event_dialog.py:334 src/event_view_dialog.py:67
+#: src/quick_add_dialog.py:86 src/today_view.py:344
+msgid "Toute la journée"
+msgstr "Todo o dia"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Dim"
+msgstr "Dom"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Jeu"
+msgstr "Qui"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Lun"
+msgstr "Seg"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Mar"
+msgstr "Ter"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Mer"
+msgstr "Qua"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Sam"
+msgstr "Sáb"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Ven"
+msgstr "Sex"
+
+#: src/calendar_view.py:313 src/views_drag.py:328
+msgid "Déplacer une occurrence récurrente"
+msgstr "Mover ocorrência repetida"
+
+#: src/calendar_view.py:314 src/views_drag.py:329
+msgid "Cet événement fait partie d'une série. Que veux-tu déplacer ?"
+msgstr "Este evento faz parte de uma série. O que queres mover?"
+
+#: src/calendar_view.py:316 src/event_view_dialog.py:139
+#: src/event_view_dialog.py:168 src/views_drag.py:125 src/views_drag.py:331
+msgid "Cette occurrence uniquement"
+msgstr "Apenas esta ocorrência"
+
+#: src/calendar_view.py:317 src/event_view_dialog.py:140
+#: src/event_view_dialog.py:169 src/views_drag.py:126 src/views_drag.py:332
+msgid "Toutes les occurrences"
+msgstr "Todas as ocorrências"
+
+#: src/calendar_view.py:426
+msgid "Avril"
+msgstr "Abril"
+
+#: src/calendar_view.py:426
+msgid "Février"
+msgstr "Fevereiro"
+
+#: src/calendar_view.py:426
+msgid "Janvier"
+msgstr "Janeiro"
+
+#: src/calendar_view.py:426
+msgid "Juin"
+msgstr "Junho"
+
+#: src/calendar_view.py:426
+msgid "Mai"
+msgstr "Maio"
+
+#: src/calendar_view.py:426
+msgid "Mars"
+msgstr "Março"
+
+#: src/calendar_view.py:427
+msgid "Août"
+msgstr "Agosto"
+
+#: src/calendar_view.py:427
+msgid "Décembre"
+msgstr "Dezembro"
+
+#: src/calendar_view.py:427
+msgid "Juillet"
+msgstr "Julho"
+
+#: src/calendar_view.py:427
+msgid "Novembre"
+msgstr "Novembro"
+
+#: src/calendar_view.py:427
+msgid "Octobre"
+msgstr "Outubro"
+
+#: src/calendar_view.py:427
+msgid "Septembre"
+msgstr "Setembro"
+
+#: src/crud_mixin.py:86
+msgid "Modification réussie"
+msgstr "Alteração guardada"
+
+#: src/crud_mixin.py:91
+msgid "Événement créé"
+msgstr "Evento criado"
+
+#: src/crud_mixin.py:197 src/crud_mixin.py:223 src/crud_mixin.py:249
+msgid "Erreur : modification non sauvegardée"
+msgstr "Erro: alteração não guardada"
+
+#: src/crud_mixin.py:302
+msgid "Erreur : création non sauvegardée"
+msgstr "Erro: criação não guardada"
+
+#: src/crud_mixin.py:320
+msgid "Série supprimée"
+msgstr "Série eliminada"
+
+#: src/crud_mixin.py:325
+msgid "Occurrence supprimée"
+msgstr "Ocorrência eliminada"
+
+#: src/crud_mixin.py:332
+msgid "Suppression réussie"
+msgstr "Eliminação bem-sucedida"
+
+#: src/crud_mixin.py:371 src/crud_mixin.py:391 src/crud_mixin.py:413
+msgid "Erreur : suppression non sauvegardée"
+msgstr "Erro: eliminação não guardada"
+
+#: src/edit_account_dialog.py:27 src/settings_page.py:520
+msgid "Modifier le compte"
+msgstr "Editar conta"
+
+#: src/edit_account_dialog.py:36
+msgid "URL DU SERVEUR"
+msgstr "URL DO SERVIDOR"
+
+#: src/edit_account_dialog.py:41
+msgid "IDENTIFIANT"
+msgstr "IDENTIFICADOR"
+
+#: src/edit_account_dialog.py:46
+msgid "MOT DE PASSE"
+msgstr "SENHA"
+
+#: src/edit_account_dialog.py:49
+msgid "Laisser vide pour ne pas modifier"
+msgstr "Deixar em branco para não alterar"
+
+#: src/edit_account_dialog.py:65 src/edit_calendar_dialog.py:46
+#: src/edit_category_dialog.py:82 src/event_dialog.py:422
+#: src/task_dialog.py:120
+msgid "Enregistrer"
+msgstr "Guardar"
+
+#: src/edit_calendar_dialog.py:26 src/settings_page.py:566
+msgid "Renommer le calendrier"
+msgstr "Renomear calendário"
+
+#: src/edit_calendar_dialog.py:30
+msgid "Nom du calendrier"
+msgstr "Nome do calendário"
+
+#: src/edit_category_dialog.py:26 src/settings_page.py:456
+msgid "Modifier la catégorie"
+msgstr "Editar categoria"
+
+#: src/event_dialog.py:45
+msgid "Modifier l'événement"
+msgstr "Editar evento"
+
+#: src/event_dialog.py:45 src/settings_page.py:660
+msgid "Nouvel événement"
+msgstr "Novo evento"
+
+#. Titre
+#: src/event_dialog.py:67
+msgid "TITRE"
+msgstr "TÍTULO"
+
+#: src/event_dialog.py:71
+msgid "Ex: Réunion d'équipe"
+msgstr "Ex: Reunião de equipe"
+
+#. Dates (début / fin sur la même ligne)
+#: src/event_dialog.py:77
+msgid "DATES"
+msgstr "DATAS"
+
+#. Récurrence
+#: src/event_dialog.py:128
+msgid "RÉCURRENCE"
+msgstr "REPETIÇÃO"
+
+#: src/event_dialog.py:133 src/task_dialog.py:23 src/task_dialog.py:27
+msgid "Aucune"
+msgstr "Nenhuma"
+
+#: src/event_dialog.py:133 src/task_dialog.py:27
+msgid "Tous les jours"
+msgstr "Todos os dias"
+
+#: src/event_dialog.py:133
+msgid "Toutes les semaines"
+msgstr "Todas as semanas"
+
+#: src/event_dialog.py:134
+msgid "Tous les ans"
+msgstr "Todos os anos"
+
+#: src/event_dialog.py:134
+msgid "Tous les mois"
+msgstr "Todos os meses"
+
+#: src/event_dialog.py:148
+msgid "Conservé : "
+msgstr "Mantido: "
+
+#: src/event_dialog.py:182
+msgid "∞"
+msgstr "∞"
+
+#: src/event_dialog.py:184
+msgid "Pas de fin"
+msgstr "Sem fim"
+
+#. Rubrique
+#: src/event_dialog.py:202 src/subscribe_ical_dialog.py:46
+msgid "RUBRIQUE"
+msgstr "SECÇÃO"
+
+#. Heures (début / fin sur la même ligne) + Toute la journée
+#: src/event_dialog.py:246
+msgid "HORAIRES"
+msgstr "HORÁRIOS"
+
+#. Rappels (3 checkboxes horizontales)
+#: src/event_dialog.py:341
+msgid "RAPPELS"
+msgstr "LEMBRETES"
+
+#: src/event_dialog.py:348
+msgid "5 min"
+msgstr "5 min"
+
+#: src/event_dialog.py:349
+msgid "10 min"
+msgstr "10 min"
+
+#: src/event_dialog.py:350
+msgid "15 min"
+msgstr "15 min"
+
+#: src/event_dialog.py:351
+msgid "30 min"
+msgstr "30 min"
+
+#: src/event_dialog.py:352 src/settings_page.py:328 src/task_dialog.py:33
+msgid "1 heure"
+msgstr "1 hora"
+
+#: src/event_dialog.py:353 src/task_dialog.py:33
+msgid "1 jour"
+msgstr "1 dia"
+
+#: src/event_dialog.py:375
+msgid "DESCRIPTION (optionnel)"
+msgstr "DESCRIÇÃO (opcional)"
+
+#: src/event_dialog.py:402 src/tasks_page.py:487
+msgid "Dupliquer"
+msgstr "Duplicar"
+
+#: src/event_dialog.py:405
+msgid "Crée une copie de cet événement, à la même date"
+msgstr "Cria uma cópia deste evento, na mesma data"
+
+#: src/event_dialog.py:410 src/event_view_dialog.py:109 src/tasks_page.py:501
+#: src/tasks_page.py:685
+msgid "Supprimer"
+msgstr "Eliminar"
+
+#: src/event_dialog.py:447
+msgid "Aucune fin"
+msgstr "Sem fim"
+
+#: src/event_view_dialog.py:63
+msgid "de"
+msgstr "de"
+
+#: src/event_view_dialog.py:63 src/event_view_dialog.py:65
+msgid "à"
+msgstr "a"
+
+#: src/event_view_dialog.py:69
+msgid "jusqu'au"
+msgstr "até"
+
+#: src/event_view_dialog.py:78
+#, python-brace-format
+msgid "Lieu : {location}"
+msgstr "Local: {location}"
+
+#: src/event_view_dialog.py:103
+msgid "Fermer"
+msgstr "Fechar"
+
+#: src/event_view_dialog.py:115 src/tasks_page.py:494
+msgid "Modifier"
+msgstr "Editar"
+
+#: src/event_view_dialog.py:136
+msgid "Modifier une occurrence récurrente"
+msgstr "Editar ocorrência repetida"
+
+#: src/event_view_dialog.py:137
+msgid ""
+"Cet événement fait partie d'une série récurrente. Que veux-tu modifier ?"
+msgstr "Este evento faz parte de uma série repetida. O que queres editar?"
+
+#: src/event_view_dialog.py:165
+msgid "Supprimer une occurrence récurrente"
+msgstr "Eliminar ocorrência repetida"
+
+#: src/event_view_dialog.py:166
+msgid ""
+"Cet événement fait partie d'une série récurrente. Que veux-tu supprimer ?"
+msgstr "Este evento faz parte de uma série repetida. O que queres eliminar?"
+
+#: src/ics_fetch.py:35
+#, python-brace-format
+msgid "redirection refusée vers un schéma non autorisé : {url}"
+msgstr "redirecionamento recusado para um esquema não permitido: {url}"
+
+#: src/ics_fetch.py:43 src/subscribe_ical_dialog.py:106
+msgid "URL invalide : seuls http, https et webcal sont acceptés."
+msgstr "URL inválido: apenas http, https e webcal são aceitos."
+
+#: src/ics_fetch.py:52
+msgid "fichier trop volumineux"
+msgstr "ficheiro demasiado grande"
+
+#: src/quick_add_dialog.py:21 src/quick_add_dialog.py:36 src/window.py:423
+msgid "Création rapide"
+msgstr "Criação rápida"
+
+#: src/quick_add_dialog.py:51 src/settings_page.py:396 src/task_dialog.py:103
+#: src/window.py:169
+msgid "Calendrier"
+msgstr "Calendário"
+
+#: src/quick_add_dialog.py:82 src/quick_add_dialog.py:100
+msgid "Texte non reconnu"
+msgstr "Texto não reconhecido"
+
+#: src/reminder_daemon.py:93
+msgid "Reporter de 10 min"
+msgstr "Adiar 10 min"
+
+#: src/reminder_daemon.py:94
+msgid "Ouvrir"
+msgstr "Abrir"
+
+#: src/reminder_daemon.py:199 src/reminder_daemon.py:516
+msgid "Événement"
+msgstr "Evento"
+
+#: src/reminder_daemon.py:200
+msgid "Rappel reporté"
+msgstr "Lembrete adiado"
+
+#: src/reminder_daemon.py:365 src/tasks_page.py:220 src/today_view.py:47
+#: src/today_view.py:199
+msgid "En retard"
+msgstr "Atrasadas"
+
+#: src/reminder_daemon.py:367
+msgid "Échéance aujourd'hui"
+msgstr "Vence hoje"
+
+#: src/reminder_daemon.py:369
+msgid "Échéance demain"
+msgstr "Vence amanhã"
+
+#: src/reminder_daemon.py:370
+#, python-brace-format
+msgid "Échéance dans {n} jours"
+msgstr "Vence em {n} dias"
+
+#: src/reminder_daemon.py:395
+msgid "Tâche"
+msgstr "Tarefa"
+
+#: src/reminder_daemon.py:443
+#, python-brace-format
+msgid "Aujourd'hui : {e} événements, {t} tâches"
+msgstr "Hoje: {e} eventos, {t} tarefas"
+
+#: src/reminder_daemon.py:454 src/settings_page.py:375
+msgid "Résumé du matin"
+msgstr "Resumo matinal"
+
+#: src/reminder_daemon.py:499
+#, python-brace-format
+msgid "Dans {n} minutes"
+msgstr "Em {n} minutos"
+
+#: src/reminder_daemon.py:502
+msgid "Dans 30 minutes"
+msgstr "Em 30 minutos"
+
+#: src/reminder_daemon.py:505
+msgid "Dans 1 heure"
+msgstr "Em 1 hora"
+
+#: src/reminder_daemon.py:508
+msgid "Demain à la même heure"
+msgstr "Amanhã no mesmo horário"
+
+#. Titre
+#: src/settings_page.py:33 src/window.py:328
+msgid "Réglages"
+msgstr "Definições"
+
+#: src/settings_page.py:58
+msgid "APPARENCE"
+msgstr "APARÊNCIA"
+
+#: src/settings_page.py:67
+msgid "Thème"
+msgstr "Tema"
+
+#: src/settings_page.py:85
+msgid "Taille de la police"
+msgstr "Tamanho da fonte"
+
+#: src/settings_page.py:88
+msgid "Taille du système"
+msgstr "Tamanho do sistema"
+
+#: src/settings_page.py:95
+msgid "Taille du calendrier"
+msgstr "Tamanho do calendário"
+
+#: src/settings_page.py:99
+msgid "Taille des textes du calendrier, en pourcentage du texte de l'application"
+msgstr "Tamanho do texto do calendário, em porcentagem do texto da aplicação"
+
+#: src/settings_page.py:103
+msgid "Langue"
+msgstr "Idioma"
+
+#: src/settings_page.py:121
+msgid "Vue au démarrage"
+msgstr "Vista ao iniciar"
+
+#: src/settings_page.py:124 src/window.py:407 src/window.py:571
+#: src/window.py:767 src/window.py:913 src/window.py:1064
+msgid "Agenda"
+msgstr "Agenda"
+
+#: src/settings_page.py:124 src/window.py:407 src/window.py:568
+#: src/window.py:767 src/window.py:909 src/window.py:1064
+msgid "Jour"
+msgstr "Dia"
+
+#. 3. Widget de droite : Recherche + Menu des vues
+#: src/settings_page.py:124 src/window.py:397 src/window.py:407
+#: src/window.py:574 src/window.py:767 src/window.py:917 src/window.py:1064
+msgid "Mois"
+msgstr "Mês"
+
+#: src/settings_page.py:124 src/window.py:407 src/window.py:565
+#: src/window.py:767 src/window.py:905 src/window.py:1064
+msgid "Semaine"
+msgstr "Semana"
+
+#: src/settings_page.py:146
+msgid "Opacité du verre"
+msgstr "Opacidade do vidro"
+
+#: src/settings_page.py:180
+msgid "ICÔNE DE L'APPLICATION"
+msgstr "ÍCONE DO APLICATIVO"
+
+#: src/settings_page.py:215
+msgid "Forcer le rafraîchissement du dock (redémarre dde-shell)"
+msgstr "Forçar atualização do dock (reinicia o dde-shell)"
+
+#: src/settings_page.py:222
+msgid "Le changement s'applique immédiatement au lanceur et au dock."
+msgstr "A alteração é aplicada imediatamente ao lançador e ao dock."
+
+#: src/settings_page.py:239
+msgid "DOCK"
+msgstr "DOCK"
+
+#: src/settings_page.py:246
+msgid "Widget du dock (horloge et calendrier)"
+msgstr "Widget do dock (relógio e calendário)"
+
+#: src/settings_page.py:258
+msgid ""
+"Affiche l'heure, la date et les événements du jour dans le dock Deepin. "
+"L'horloge Date et Heure de Deepin est masquée, puis remise à la "
+"désactivation. Le dock redémarre pour appliquer le changement."
+msgstr ""
+"Mostra a hora, a data e os eventos do dia no dock do Deepin. O relógio «Data "
+"e hora» do Deepin fica oculto e volta ao desativar o widget. O dock reinicia "
+"para aplicar a mudança."
+
+#: src/settings_page.py:267
+msgid "Redémarrer le dock"
+msgstr "Reiniciar o dock"
+
+#: src/settings_page.py:284
+msgid "SYNCHRONISATION"
+msgstr "SINCRONIZAÇÃO"
+
+#: src/settings_page.py:293
+msgid "Récupérer les événements passés (jours)"
+msgstr "Recuperar eventos passados (dias)"
+
+#: src/settings_page.py:308
+msgid "Récupérer les événements futurs (jours)"
+msgstr "Recuperar eventos futuros (dias)"
+
+#: src/settings_page.py:323
+msgid "Intervalle de synchro automatique"
+msgstr "Intervalo de sincronização automática"
+
+#: src/settings_page.py:328 src/settings_page.py:361 src/task_dialog.py:32
+msgid "15 minutes"
+msgstr "15 minutos"
+
+#: src/settings_page.py:328
+msgid "2 heures"
+msgstr "2 horas"
+
+#: src/settings_page.py:328 src/settings_page.py:361 src/task_dialog.py:33
+msgid "30 minutes"
+msgstr "30 minutos"
+
+#: src/settings_page.py:328
+msgid "Jamais"
+msgstr "Nunca"
+
+#: src/settings_page.py:340
+msgid "Rappel des événements toute la journée"
+msgstr "Lembrete de eventos de dia inteiro"
+
+#: src/settings_page.py:356
+msgid "Report d'un rappel"
+msgstr "Duração do adiamento"
+
+#: src/settings_page.py:361 src/task_dialog.py:32
+msgid "10 minutes"
+msgstr "10 minutos"
+
+#: src/settings_page.py:361 src/task_dialog.py:32
+msgid "5 minutes"
+msgstr "5 minutos"
+
+#: src/settings_page.py:382
+msgid "Une notification chaque matin avec les événements et les tâches du jour"
+msgstr "Uma notificação cada manhã com os eventos e tarefas do dia"
+
+#: src/settings_page.py:390
+msgid "Page d'ouverture"
+msgstr "Página inicial"
+
+#: src/settings_page.py:393
+msgid "Page affichée quand Luma démarre"
+msgstr "Página que o Luma mostra ao arrancar"
+
+#: src/settings_page.py:413
+msgid "CATÉGORIES"
+msgstr "CATEGORIAS"
+
+#: src/settings_page.py:464
+msgid "Supprimer la catégorie"
+msgstr "Eliminar categoria"
+
+#. Bouton ajouter catégorie
+#: src/settings_page.py:471
+msgid "+ Ajouter une catégorie"
+msgstr "+ Adicionar uma categoria"
+
+#. Bouton Ajouter un compte
+#: src/settings_page.py:485
+msgid "+ Ajouter un compte"
+msgstr "+ Adicionar uma conta"
+
+#: src/settings_page.py:495
+msgid "Aucun compte configuré."
+msgstr "Nenhuma conta configurada."
+
+#: src/settings_page.py:528
+msgid "Supprimer le compte"
+msgstr "Eliminar conta"
+
+#. Bouton S'abonner à un .ics
+#: src/settings_page.py:576
+msgid "+ S'abonner à un calendrier (.ics)"
+msgstr "+ Subscrever a um calendário (.ics)"
+
+#: src/settings_page.py:586 src/window_settings.py:23
+msgid "Exporter en .ics"
+msgstr "Exportar para .ics"
+
+#: src/settings_page.py:590 src/window_settings.py:49 src/window_settings.py:63
+msgid "Importer un .ics"
+msgstr "Importar .ics"
+
+#: src/settings_page.py:607
+msgid "ABONNEMENTS .ICS"
+msgstr "SUBSCRIÇÕES .ICS"
+
+#: src/settings_page.py:640
+msgid "Supprimer l'abonnement"
+msgstr "Eliminar subscrição"
+
+#: src/settings_page.py:655
+msgid "RACCOURCIS CLAVIER"
+msgstr "ATALHOS DE TECLADO"
+
+#: src/settings_page.py:661
+msgid "Rechercher"
+msgstr "Pesquisar"
+
+#: src/settings_page.py:662
+msgid "Revenir à aujourd'hui"
+msgstr "Ir para hoje"
+
+#: src/settings_page.py:663
+msgid "Vue Mois"
+msgstr "Vista mensal"
+
+#: src/settings_page.py:664
+msgid "Vue Semaine"
+msgstr "Vista semanal"
+
+#: src/settings_page.py:665
+msgid "Vue Jour"
+msgstr "Vista diária"
+
+#: src/settings_page.py:666
+msgid "Période précédente / suivante"
+msgstr "Período anterior / seguinte"
+
+#: src/settings_page.py:667
+msgid "Effacer la recherche"
+msgstr "Limpar pesquisa"
+
+#: src/settings_page.py:698
+msgid "Aucun journal pour le moment."
+msgstr "Ainda sem registo."
+
+#: src/settings_page.py:712
+msgid "Journal de Luma"
+msgstr "Registo do Luma"
+
+#. 4. Description
+#: src/settings_page.py:773
+msgid ""
+"Un calendrier moderne pour Deepin.\n"
+"Spécialement développé pour Deepin Linux."
+msgstr ""
+"Um calendário moderno para o Deepin.\n"
+"Desenvolvido especialmente para o Deepin Linux."
+
+#: src/settings_page.py:811
+msgid "Signaler un bug"
+msgstr "Reportar um erro"
+
+#: src/settings_page.py:812
+msgid "Discussion"
+msgstr "Discussão"
+
+#: src/settings_page.py:813
+msgid "Journal des modifications"
+msgstr "Registo de alterações"
+
+#: src/settings_page.py:814
+msgid "Site web"
+msgstr "Website"
+
+#: src/settings_page.py:831
+msgid "Voir le journal"
+msgstr "Ver registo"
+
+#: src/subscribe_ical_dialog.py:29
+msgid "S'abonner à un calendrier (.ics)"
+msgstr "Subscrever a um calendário (.ics)"
+
+#. Nom
+#: src/subscribe_ical_dialog.py:34
+msgid "NOM DU CALENDRIER"
+msgstr "NOME DO CALENDÁRIO"
+
+#: src/subscribe_ical_dialog.py:36
+msgid "Ex: Vacances scolaires"
+msgstr "Ex: Férias escolares"
+
+#. URL
+#: src/subscribe_ical_dialog.py:40
+msgid "URL DU FICHIER .ics"
+msgstr "URL DO FICHEIRO .ics"
+
+#: src/subscribe_ical_dialog.py:42
+msgid "https://exemple.com/calendrier.ics"
+msgstr "https://exemplo.com/calendario.ics"
+
+#. Bouton pour créer une nouvelle rubrique
+#: src/subscribe_ical_dialog.py:53
+msgid "+ Créer une nouvelle rubrique"
+msgstr "+ Criar nova secção"
+
+#: src/subscribe_ical_dialog.py:73 src/subscribe_ical_dialog.py:136
+msgid "S'abonner"
+msgstr "Subscrever"
+
+#: src/subscribe_ical_dialog.py:103
+msgid "Veuillez remplir tous les champs."
+msgstr "Por favor, preenche todos os campos."
+
+#: src/subscribe_ical_dialog.py:110
+msgid "Vérification..."
+msgstr "A verificar..."
+
+#: src/subscribe_ical_dialog.py:117
+msgid "Le fichier ne semble pas être un calendrier .ics valide."
+msgstr "O ficheiro não parece ser um calendário .ics válido."
+
+#: src/subscribe_ical_dialog.py:122
+#, python-brace-format
+msgid "Impossible de télécharger le fichier : {err}"
+msgstr "Impossível transferir o ficheiro: {err}"
+
+#: src/sync_engine.py:560
+msgid "Personnel"
+msgstr "Pessoal"
+
+#: src/sync_engine.py:561
+msgid "Travail"
+msgstr "Trabalho"
+
+#: src/sync_engine.py:562
+msgid "Autre"
+msgstr "Outro"
+
+#: src/sync_engine.py:863
+msgid "Abonnements .ics"
+msgstr "Assinaturas .ics"
+
+#: src/sync_engine.py:986
+msgid "(conflit)"
+msgstr "(conflito)"
+
+#: src/sync_engine.py:1062 src/tasks_page.py:300 src/tasks_page.py:376
+#: src/tasks_page.py:678 src/tasks_page.py:714 src/tasks_page.py:741
+#: src/today_view.py:350 src/today_view.py:372
+msgid "Sans titre"
+msgstr "Sem título"
+
+#: src/task_dialog.py:23 src/tasks_page.py:463
+msgid "Basse"
+msgstr "Baixa"
+
+#: src/task_dialog.py:23 src/tasks_page.py:463
+msgid "Haute"
+msgstr "Alta"
+
+#: src/task_dialog.py:23 src/tasks_page.py:463
+msgid "Normale"
+msgstr "Normal"
+
+#: src/task_dialog.py:27
+msgid "Chaque semaine"
+msgstr "Todas as semanas"
+
+#: src/task_dialog.py:28
+msgid "Chaque mois"
+msgstr "Todos os meses"
+
+#: src/task_dialog.py:32
+msgid "Aucun"
+msgstr "Nenhum"
+
+#: src/task_dialog.py:42 src/task_dialog.py:55
+msgid "Modifier la tâche"
+msgstr "Editar a tarefa"
+
+#: src/task_dialog.py:42 src/task_dialog.py:55
+msgid "Nouvelle tâche"
+msgstr "Nova tarefa"
+
+#: src/task_dialog.py:61
+msgid "Titre de la tâche"
+msgstr "Título da tarefa"
+
+#: src/task_dialog.py:66
+msgid "Description (facultatif)"
+msgstr "Descrição (opcional)"
+
+#: src/task_dialog.py:75
+msgid "Avoir une échéance"
+msgstr "Definir uma data limite"
+
+#: src/task_dialog.py:91 src/tasks_page.py:394
+msgid "Priorité"
+msgstr "Prioridade"
+
+#: src/task_dialog.py:94
+msgid "Par exemple : Travail, Maison"
+msgstr "Por exemplo: Trabalho, Casa"
+
+#: src/task_dialog.py:95
+msgid "Catégories"
+msgstr "Categorias"
+
+#: src/task_dialog.py:97
+msgid "Répétition"
+msgstr "Repetição"
+
+#: src/task_dialog.py:99
+msgid "Rappel"
+msgstr "Lembrete"
+
+#. Résultats de recherche dans les tâches
+#: src/tasks_page.py:55 src/window.py:144 src/window.py:199
+msgid "Tâches"
+msgstr "Tarefas"
+
+#: src/tasks_page.py:63
+msgid "+ Nouvelle tâche"
+msgstr "+ Nova tarefa"
+
+#: src/tasks_page.py:73
+msgid "Ajouter une tâche, par ex. « Essai vendredi 17h »"
+msgstr "Adicionar uma tarefa, p. ex. \"Teste sexta 17h\""
+
+#: src/tasks_page.py:81 src/tasks_page.py:295
+msgid "Tous les calendriers"
+msgstr "Todos os calendários"
+
+#: src/tasks_page.py:82
+msgid "Filtrer par calendrier"
+msgstr "Filtrar por calendário"
+
+#: src/tasks_page.py:86 src/today_view.py:49
+msgid "Cette semaine"
+msgstr "Esta semana"
+
+#: src/tasks_page.py:86
+msgid "Toutes les dates"
+msgstr "Todas as datas"
+
+#: src/tasks_page.py:87
+msgid "Ce mois"
+msgstr "Este mês"
+
+#: src/tasks_page.py:88
+msgid "Filtrer par période"
+msgstr "Filtrar por período"
+
+#: src/tasks_page.py:223
+msgid "Les prochains 7 jours"
+msgstr "Os próximos 7 dias"
+
+#: src/tasks_page.py:224
+msgid "Plus tard"
+msgstr "Mais tarde"
+
+#: src/tasks_page.py:225
+msgid "Pas de date"
+msgstr "Sem data"
+
+#: src/tasks_page.py:257
+msgid "Terminées"
+msgstr "Concluídas"
+
+#: src/tasks_page.py:262
+msgid "Aucune tâche pour le moment."
+msgstr "Ainda sem tarefas."
+
+#: src/tasks_page.py:271
+#, python-brace-format
+msgid "À faire : {n}"
+msgstr "A fazer: {n}"
+
+#: src/tasks_page.py:273
+msgid "Tout est fait."
+msgstr "Todas as semanas"
+
+#: src/tasks_page.py:370
+msgid "Marquer comme terminée"
+msgstr "Marcar como concluída"
+
+#: src/tasks_page.py:400
+msgid "Tâche récurrente"
+msgstr "Tarefa recorrente"
+
+#: src/tasks_page.py:435
+#, python-brace-format
+msgid "{n} sous-tâche(s)"
+msgstr "{n} subtarefa(s)"
+
+#: src/tasks_page.py:470
+msgid "Plus d'actions"
+msgstr "Mais ações"
+
+#: src/tasks_page.py:480
+msgid "+ Sous-tâche"
+msgstr "+ Subtarefa"
+
+#: src/tasks_page.py:533
+msgid "hier"
+msgstr "ontem"
+
+#: src/tasks_page.py:535
+msgid "aujourd'hui"
+msgstr "hoje"
+
+#: src/tasks_page.py:537
+msgid "demain"
+msgstr "amanhã"
+
+#: src/tasks_page.py:552
+msgid "Tâche terminée, confirmée par le serveur."
+msgstr "Tarefa concluída, confirmada pelo servidor."
+
+#: src/tasks_page.py:553
+msgid "Tâche rouverte, confirmée par le serveur."
+msgstr "Tarefa reaberta, confirmada pelo servidor."
+
+#: src/tasks_page.py:557
+msgid "Le serveur n'a pas accepté le changement"
+msgstr "O servidor não aceitou a alteração"
+
+#: src/tasks_page.py:558
+msgid "Tâche non mise à jour"
+msgstr "Tarefa não atualizada"
+
+#: src/tasks_page.py:574 src/tasks_page.py:591 src/tasks_page.py:610
+#: src/tasks_page.py:710 src/tasks_page.py:737
+msgid "Aucun calendrier"
+msgstr "Nenhum calendário"
+
+#: src/tasks_page.py:580 src/tasks_page.py:723 src/tasks_page.py:770
+msgid "Tâche non créée"
+msgstr "Tarefa não criada"
+
+#: src/tasks_page.py:585 src/tasks_page.py:774
+msgid "Tâche créée"
+msgstr "Tarefa criada"
+
+#: src/tasks_page.py:637
+msgid "Vérification sur le serveur…"
+msgstr "A verificar o servidor…"
+
+#: src/tasks_page.py:672
+msgid "Modification confirmée par le serveur."
+msgstr "Alteração confirmada pelo servidor."
+
+#: src/tasks_page.py:673
+msgid "Le serveur n'a pas accepté la modification"
+msgstr "O servidor não aceitou a alteração"
+
+#: src/tasks_page.py:674
+msgid "Tâche non modifiée"
+msgstr "Tarefa não atualizada"
+
+#: src/tasks_page.py:681
+msgid "Supprimer la tâche ?"
+msgstr "Eliminar a tarefa?"
+
+#: src/tasks_page.py:682
+#, python-brace-format
+msgid "« {title} » sera supprimée du calendrier et de vos autres appareils."
+msgstr "«{title}» será eliminada do calendário e dos seus outros dispositivos."
+
+#: src/tasks_page.py:701
+msgid "Suppression confirmée par le serveur. Ctrl+Z pour annuler."
+msgstr "Eliminação confirmada pelo servidor. Ctrl+Z para anular."
+
+#: src/tasks_page.py:702
+msgid "Le serveur n'a pas accepté la suppression"
+msgstr "O servidor não aceitou a eliminação"
+
+#: src/tasks_page.py:703
+msgid "Tâche non supprimée"
+msgstr "Tarefa não eliminada"
+
+#: src/tasks_page.py:726
+msgid "Tâche dupliquée"
+msgstr "Tarefa duplicada"
+
+#: src/tasks_page.py:732
+msgid "Rien à annuler"
+msgstr "Nada para anular"
+
+#: src/tasks_page.py:750
+msgid "Tâche non recréée"
+msgstr "Tarefa não restaurada"
+
+#: src/tasks_page.py:753
+msgid "Tâche restaurée"
+msgstr "Tarefa restaurada"
+
+#: src/today_view.py:43
+msgid "Événements du jour"
+msgstr "Eventos de hoje"
+
+#: src/today_view.py:45
+msgid "Tâches du jour"
+msgstr "Tarefas de hoje"
+
+#: src/today_view.py:80
+msgid "+ Événement"
+msgstr "+ Evento"
+
+#: src/today_view.py:83
+msgid "Créer un événement à la date du jour"
+msgstr "Criar um evento para hoje"
+
+#: src/today_view.py:87
+msgid "+ Tâche"
+msgstr "+ Tarefa"
+
+#: src/today_view.py:90
+msgid "Créer une tâche pour aujourd'hui"
+msgstr "Criar uma tarefa para hoje"
+
+#: src/today_view.py:274
+msgid "Rien aujourd'hui."
+msgstr "Nada hoje."
+
+#: src/today_view.py:285
+msgid "Rien à faire aujourd'hui."
+msgstr "Nada para fazer hoje."
+
+#: src/today_view.py:286
+#, python-brace-format
+msgid "{done} sur {total}"
+msgstr "{done} de {total}"
+
+#: src/today_view.py:297
+msgid "Rien en retard."
+msgstr "Nada atrasado."
+
+#: src/today_view.py:311
+msgid "Événements"
+msgstr "Eventos"
+
+#: src/today_view.py:312
+msgid "Tâches à faire"
+msgstr "Tarefas por fazer"
+
+#: src/views_drag.py:122
+msgid "Redimensionner une occurrence récurrente"
+msgstr "Redimensionar ocorrência repetida"
+
+#: src/views_drag.py:123
+msgid "Cet événement fait partie d'une série. Que veux-tu redimensionner ?"
+msgstr "Este evento faz parte de uma série. O que queres redimensionar?"
+
+#: src/window.py:135
+msgid "Rechercher..."
+msgstr "Pesquisar..."
+
+#: src/window.py:236
+msgid "MES CALENDRIERS"
+msgstr "MEUS CALENDÁRIOS"
+
+#. Bouton Synchroniser
+#: src/window.py:282
+msgid "Synchroniser maintenant"
+msgstr "Sincronizar agora"
+
+#: src/window.py:342
+msgid "À propos"
+msgstr "Acerca de"
+
+#: src/window.py:690
+msgid "Aucun calendrier visible"
+msgstr "Nenhum calendário visível"
+
+#: src/window.py:736
+msgid "Icône de l'application mise à jour"
+msgstr "Ícone do aplicativo atualizado"
+
+#: src/window.py:1037
+msgid "Synchronisation des calendriers..."
+msgstr "A sincronizar calendários..."
+
+#: src/window.py:1053 src/window.py:1102
+msgid "Synchronisation terminée !"
+msgstr "Sincronização concluída!"
+
+#: src/window.py:1056 src/window.py:1096
+#, python-brace-format
+msgid "Erreur de synchronisation : {err}"
+msgstr "Erro de sincronização: {err}"
+
+#: src/window.py:1271
+#, python-brace-format
+msgid "{n} tâche(s)"
+msgstr "{n} tarefa(s)"
+
+#: src/window_settings.py:36
+#, python-brace-format
+msgid "Export terminé : {n} événement(s)"
+msgstr "Exportação concluída: {n} evento(s)"
+
+#: src/window_settings.py:38
+#, python-brace-format
+msgid "Export impossible : {err}"
+msgstr "Exportação impossível: {err}"
+
+#: src/window_settings.py:43
+msgid "Aucun calendrier modifiable"
+msgstr "Nenhum calendário editável"
+
+#: src/window_settings.py:50
+msgid "Calendrier de destination :"
+msgstr "Calendário de destino:"
+
+#: src/window_settings.py:78
+#, python-brace-format
+msgid "Fichier .ics illisible : {err}"
+msgstr "Arquivo .ics ilegível: {err}"
+
+#: src/window_settings.py:87
+#, python-brace-format
+msgid "Import terminé : {ok} importé(s), {failed} échec(s)"
+msgstr "Importação concluída: {ok} importado(s), {failed} falha(s)"
+
+#: src/window_settings.py:205
+msgid "Redémarrer Luma ?"
+msgstr "Reiniciar o Luma?"
+
+#: src/window_settings.py:206
+msgid "Le changement de langue nécessite un redémarrage de l'application."
+msgstr "A alteração do idioma requer o reinício da aplicação."
+
+#: src/window_settings.py:275 src/window_settings.py:311
+msgid "Application au dock…"
+msgstr "Aplicar ao dock…"
+
+#: src/window_settings.py:292
+#, python-brace-format
+msgid "Installation impossible : {err}"
+msgstr "Não foi possível instalar: {err}"
+
+#: src/window_settings.py:293
+#, python-brace-format
+msgid "Désinstallation impossible : {err}"
+msgstr "Não foi possível desinstalar: {err}"
+
+#: src/window_settings.py:307
+msgid "Dock redémarré"
+msgstr "Dock reiniciado"
+
+#: src/window_settings.py:353
+#, python-brace-format
+msgid "Supprimer la catégorie '{name}' ?"
+msgstr "Eliminar a categoria '{name}'?"
+
+#: src/window_settings.py:354
+msgid ""
+"Les calendriers associés à cette catégorie seront réassignés à la première "
+"catégorie disponible. Les événements ne seront pas supprimés."
+msgstr ""
+"Os calendários associados a esta categoria serão reatribuídos à primeira "
+"categoria disponível. Os eventos não serão eliminados."
+
+#: src/window_settings.py:384
+#, python-brace-format
+msgid "Supprimer l'abonnement '{name}' ?"
+msgstr "Eliminar a subscrição '{name}'?"
+
+#: src/window_sidebar.py:21
+#, python-brace-format
+msgid "Dernière synchro : {date}"
+msgstr "Última sincronização: {date}"
+
+#: src/window_sidebar.py:23
+msgid "Jamais synchronisé"
+msgstr "Nunca sincronizado"
+
+#: src/window_sidebar.py:25
+#, python-brace-format
+msgid "⚠ {name} : {err}"
+msgstr "⚠ {name}: {err}"
+
+#. Utilise la nouvelle classe CSS
+#: src/window_sidebar.py:208
+msgid "Changer la couleur"
+msgstr "Alterar a cor"
+
+#: src/window_sidebar.py:295
+#, python-brace-format
+msgid "Supprimer le compte '{name}' ?"
+msgstr "Eliminar a conta '{name}'?"
+
+#: src/window_sidebar.py:296
+msgid ""
+"Tous les calendriers et événements de ce compte seront retirés de Luma. Les "
+"données sur le serveur ne seront pas affectées."
+msgstr ""
+"Todos os calendários e eventos desta conta serão removidos do Luma. Os dados "
+"no servidor não serão afetados."
+
+#~ msgid "Tâche non envoyée au serveur"
+#~ msgstr "Tarefa não enviada ao servidor"
+
+#~ msgid "Automatique"
+#~ msgstr "Automático"
+
+#~ msgid "Clair"
+#~ msgstr "Claro"
+
+#~ msgid "Sombre"
+#~ msgstr "Escuro"
+
+#~ msgid "Coati"
+#~ msgstr "Coati"
+
+#~ msgid "Glass"
+#~ msgstr "Glass"
+
+#~ msgid "Pro"
+#~ msgstr "Pro"
+
+msgid "Heure"
+msgstr "Hora"
+
+msgid "Notifications des événements"
+msgstr "Notificações de eventos"
+
+msgid "Recevoir une notification à chaque rappel d'événement"
+msgstr "Receber uma notificação a cada lembrete de evento"
+
+msgid "Notifications des tâches"
+msgstr "Notificações de tarefas"
+
+msgid "Recevoir une notification à chaque rappel de tâche"
+msgstr "Receber uma notificação a cada lembrete de tarefa"
+
+msgid "GÉNÉRAL"
+msgstr "Geral"
+
+msgid "NOTIFICATIONS"
+msgstr "NOTIFICAÇÕES"
+
+msgid "COMPTES ET CALENDRIERS"
+msgstr "CONTAS E CALENDÁRIOS"
+
+msgid "Ajouter une description..."
+msgstr "Adicionar uma descrição..."

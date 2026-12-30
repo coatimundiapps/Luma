@@ -1,0 +1,1480 @@
+msgid ""
+msgstr ""
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 18:35+0100\n"
+"Language: zh\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+#: src/account_dialog.py:29
+msgid "Ajouter un compte CalDAV"
+msgstr "添加 CalDAV 账户"
+
+#: src/account_dialog.py:36 src/edit_account_dialog.py:31
+msgid "NOM DU COMPTE"
+msgstr "账户名称"
+
+#: src/account_dialog.py:40
+msgid "Ex: Infomaniak - Perso"
+msgstr "例如：Infomaniak - 个人"
+
+#: src/account_dialog.py:48
+msgid "URL DU SERVEUR CALDAV"
+msgstr "CALDAV 服务器 URL"
+
+#: src/account_dialog.py:52
+msgid "https://sync.infomaniak.com/"
+msgstr "https://sync.infomaniak.com/"
+
+#: src/account_dialog.py:60
+msgid "IDENTIFIANTS"
+msgstr "凭据"
+
+#: src/account_dialog.py:65
+msgid "Nom d'utilisateur (ex: AB12345)"
+msgstr "用户名（例如：AB12345）"
+
+#: src/account_dialog.py:71
+msgid "Mot de passe d'application"
+msgstr "应用密码"
+
+#: src/account_dialog.py:78 src/edit_account_dialog.py:53
+msgid ""
+"Trousseau système indisponible : le mot de passe est stocké dans un fichier "
+"privé (droits 0600). Installez libsecret-tools pour utiliser le trousseau."
+msgstr ""
+"系统密钥环不可用：密码将保存在私有文件中（权限 0600）。若要使用密钥环，请安"
+"装 libsecret-tools。"
+
+#: src/account_dialog.py:87 src/add_category_dialog.py:77
+#: src/calendar_view.py:318 src/edit_account_dialog.py:61
+#: src/edit_calendar_dialog.py:42 src/edit_category_dialog.py:78
+#: src/event_dialog.py:417 src/event_view_dialog.py:141
+#: src/event_view_dialog.py:170 src/quick_add_dialog.py:60
+#: src/subscribe_ical_dialog.py:69 src/task_dialog.py:118 src/tasks_page.py:684
+#: src/views_drag.py:127 src/views_drag.py:333
+msgid "Annuler"
+msgstr "取消"
+
+#: src/account_dialog.py:92
+msgid "Ajouter"
+msgstr "添加"
+
+#: src/add_category_dialog.py:25
+msgid "Nouvelle catégorie"
+msgstr "新类别"
+
+#: src/add_category_dialog.py:29 src/edit_category_dialog.py:30
+msgid "NOM"
+msgstr "名称"
+
+#: src/add_category_dialog.py:31
+msgid "Ex: Famille, Loisirs..."
+msgstr "例如：家庭、休闲..."
+
+#: src/add_category_dialog.py:34 src/edit_category_dialog.py:35
+msgid "COULEUR"
+msgstr "颜色"
+
+#: src/add_category_dialog.py:81 src/quick_add_dialog.py:64
+#: src/task_dialog.py:120
+msgid "Créer"
+msgstr "创建"
+
+#: src/agenda_view.py:94
+msgid "30 prochains jours"
+msgstr "未来 30 天"
+
+#: src/agenda_view.py:96 src/views.py:137
+msgid "avr."
+msgstr "4月"
+
+#: src/agenda_view.py:96 src/views.py:137
+msgid "févr."
+msgstr "2月"
+
+#: src/agenda_view.py:96 src/views.py:137
+msgid "janv."
+msgstr "1月"
+
+#: src/agenda_view.py:96 src/agenda_view.py:137 src/views.py:137
+#: src/views.py:145
+msgid "juin"
+msgstr "六月"
+
+#: src/agenda_view.py:96 src/agenda_view.py:137 src/views.py:137
+#: src/views.py:145
+msgid "mai"
+msgstr "五月"
+
+#: src/agenda_view.py:96 src/agenda_view.py:137 src/views.py:137
+#: src/views.py:145
+msgid "mars"
+msgstr "三月"
+
+#: src/agenda_view.py:97 src/agenda_view.py:138 src/views.py:138
+#: src/views.py:146
+msgid "août"
+msgstr "八月"
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "déc."
+msgstr "12月"
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "juil."
+msgstr "7月"
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "nov."
+msgstr "11月"
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "oct."
+msgstr "10月"
+
+#: src/agenda_view.py:97 src/views.py:138
+msgid "sept."
+msgstr "9月"
+
+#: src/agenda_view.py:124
+msgid "Aucun événement à venir dans cette période"
+msgstr "此期间没有即将发生的事件"
+
+#: src/agenda_view.py:137 src/views.py:145
+msgid "avril"
+msgstr "四月"
+
+#: src/agenda_view.py:137 src/views.py:145
+msgid "février"
+msgstr "二月"
+
+#: src/agenda_view.py:137 src/views.py:145
+msgid "janvier"
+msgstr "一月"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "décembre"
+msgstr "十二月"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "juillet"
+msgstr "七月"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "novembre"
+msgstr "十一月"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "octobre"
+msgstr "十月"
+
+#: src/agenda_view.py:138 src/views.py:146
+msgid "septembre"
+msgstr "九月"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Dimanche"
+msgstr "星期日"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Jeudi"
+msgstr "星期四"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Lundi"
+msgstr "星期一"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Mardi"
+msgstr "星期二"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Mercredi"
+msgstr "星期三"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Samedi"
+msgstr "星期六"
+
+#: src/agenda_view.py:139 src/views.py:147
+msgid "Vendredi"
+msgstr "星期五"
+
+#. (le bloc de la barre de recherche est déplacé plus bas, après view_menu)
+#. 1. Widget de gauche : Bouton "Aujourd'hui"
+#: src/agenda_view.py:142 src/settings_page.py:396 src/tasks_page.py:86
+#: src/tasks_page.py:221 src/today_view.py:72 src/window.py:213
+#: src/window.py:374
+msgid "Aujourd'hui"
+msgstr "今天"
+
+#: src/agenda_view.py:144 src/tasks_page.py:222
+msgid "Demain"
+msgstr "明天"
+
+#: src/agenda_view.py:159
+msgid "événement"
+msgstr "事件"
+
+#: src/agenda_view.py:159
+msgid "événements"
+msgstr "事件"
+
+#: src/agenda_view.py:193 src/event_dialog.py:334 src/event_view_dialog.py:67
+#: src/quick_add_dialog.py:86 src/today_view.py:344
+msgid "Toute la journée"
+msgstr "全天"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Dim"
+msgstr "周日"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Jeu"
+msgstr "周四"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Lun"
+msgstr "周一"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Mar"
+msgstr "周二"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Mer"
+msgstr "周三"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Sam"
+msgstr "周六"
+
+#: src/calendar_view.py:125 src/views.py:622
+msgid "Ven"
+msgstr "周五"
+
+#: src/calendar_view.py:313 src/views_drag.py:328
+msgid "Déplacer une occurrence récurrente"
+msgstr "移动重复实例"
+
+#: src/calendar_view.py:314 src/views_drag.py:329
+msgid "Cet événement fait partie d'une série. Que veux-tu déplacer ?"
+msgstr "此事件属于一个系列。你想移动什么？"
+
+#: src/calendar_view.py:316 src/event_view_dialog.py:139
+#: src/event_view_dialog.py:168 src/views_drag.py:125 src/views_drag.py:331
+msgid "Cette occurrence uniquement"
+msgstr "仅此实例"
+
+#: src/calendar_view.py:317 src/event_view_dialog.py:140
+#: src/event_view_dialog.py:169 src/views_drag.py:126 src/views_drag.py:332
+msgid "Toutes les occurrences"
+msgstr "所有实例"
+
+#: src/calendar_view.py:426
+msgid "Avril"
+msgstr "四月"
+
+#: src/calendar_view.py:426
+msgid "Février"
+msgstr "二月"
+
+#: src/calendar_view.py:426
+msgid "Janvier"
+msgstr "一月"
+
+#: src/calendar_view.py:426
+msgid "Juin"
+msgstr "六月"
+
+#: src/calendar_view.py:426
+msgid "Mai"
+msgstr "五月"
+
+#: src/calendar_view.py:426
+msgid "Mars"
+msgstr "三月"
+
+#: src/calendar_view.py:427
+msgid "Août"
+msgstr "八月"
+
+#: src/calendar_view.py:427
+msgid "Décembre"
+msgstr "十二月"
+
+#: src/calendar_view.py:427
+msgid "Juillet"
+msgstr "七月"
+
+#: src/calendar_view.py:427
+msgid "Novembre"
+msgstr "十一月"
+
+#: src/calendar_view.py:427
+msgid "Octobre"
+msgstr "十月"
+
+#: src/calendar_view.py:427
+msgid "Septembre"
+msgstr "九月"
+
+#: src/crud_mixin.py:86
+msgid "Modification réussie"
+msgstr "修改成功"
+
+#: src/crud_mixin.py:91
+msgid "Événement créé"
+msgstr "事件已创建"
+
+#: src/crud_mixin.py:197 src/crud_mixin.py:223 src/crud_mixin.py:249
+msgid "Erreur : modification non sauvegardée"
+msgstr "错误：修改未保存"
+
+#: src/crud_mixin.py:302
+msgid "Erreur : création non sauvegardée"
+msgstr "错误：创建未保存"
+
+#: src/crud_mixin.py:320
+msgid "Série supprimée"
+msgstr "系列已删除"
+
+#: src/crud_mixin.py:325
+msgid "Occurrence supprimée"
+msgstr "实例已删除"
+
+#: src/crud_mixin.py:332
+msgid "Suppression réussie"
+msgstr "删除成功"
+
+#: src/crud_mixin.py:371 src/crud_mixin.py:391 src/crud_mixin.py:413
+msgid "Erreur : suppression non sauvegardée"
+msgstr "错误：删除未保存"
+
+#: src/edit_account_dialog.py:27 src/settings_page.py:520
+msgid "Modifier le compte"
+msgstr "修改账户"
+
+#: src/edit_account_dialog.py:36
+msgid "URL DU SERVEUR"
+msgstr "服务器 URL"
+
+#: src/edit_account_dialog.py:41
+msgid "IDENTIFIANT"
+msgstr "标识符"
+
+#: src/edit_account_dialog.py:46
+msgid "MOT DE PASSE"
+msgstr "密码"
+
+#: src/edit_account_dialog.py:49
+msgid "Laisser vide pour ne pas modifier"
+msgstr "留空表示不修改"
+
+#: src/edit_account_dialog.py:65 src/edit_calendar_dialog.py:46
+#: src/edit_category_dialog.py:82 src/event_dialog.py:422
+#: src/task_dialog.py:120
+msgid "Enregistrer"
+msgstr "保存"
+
+#: src/edit_calendar_dialog.py:26 src/settings_page.py:566
+msgid "Renommer le calendrier"
+msgstr "重命名日历"
+
+#: src/edit_calendar_dialog.py:30
+msgid "Nom du calendrier"
+msgstr "日历名称"
+
+#: src/edit_category_dialog.py:26 src/settings_page.py:456
+msgid "Modifier la catégorie"
+msgstr "修改类别"
+
+#: src/event_dialog.py:45
+msgid "Modifier l'événement"
+msgstr "编辑事件"
+
+#: src/event_dialog.py:45 src/settings_page.py:660
+msgid "Nouvel événement"
+msgstr "新建事件"
+
+#. Titre
+#: src/event_dialog.py:67
+msgid "TITRE"
+msgstr "标题"
+
+#: src/event_dialog.py:71
+msgid "Ex: Réunion d'équipe"
+msgstr "例如：团队会议"
+
+#. Dates (début / fin sur la même ligne)
+#: src/event_dialog.py:77
+msgid "DATES"
+msgstr "日期"
+
+#. Récurrence
+#: src/event_dialog.py:128
+msgid "RÉCURRENCE"
+msgstr "重复"
+
+#: src/event_dialog.py:133 src/task_dialog.py:23 src/task_dialog.py:27
+msgid "Aucune"
+msgstr "无"
+
+#: src/event_dialog.py:133 src/task_dialog.py:27
+msgid "Tous les jours"
+msgstr "每天"
+
+#: src/event_dialog.py:133
+msgid "Toutes les semaines"
+msgstr "每周"
+
+#: src/event_dialog.py:134
+msgid "Tous les ans"
+msgstr "每年"
+
+#: src/event_dialog.py:134
+msgid "Tous les mois"
+msgstr "每月"
+
+#: src/event_dialog.py:148
+msgid "Conservé : "
+msgstr "保留："
+
+#: src/event_dialog.py:182
+msgid "∞"
+msgstr "∞"
+
+#: src/event_dialog.py:184
+msgid "Pas de fin"
+msgstr "无结束"
+
+#. Rubrique
+#: src/event_dialog.py:202 src/subscribe_ical_dialog.py:46
+msgid "RUBRIQUE"
+msgstr "栏目"
+
+#. Heures (début / fin sur la même ligne) + Toute la journée
+#: src/event_dialog.py:246
+msgid "HORAIRES"
+msgstr "时间"
+
+#. Rappels (3 checkboxes horizontales)
+#: src/event_dialog.py:341
+msgid "RAPPELS"
+msgstr "提醒"
+
+#: src/event_dialog.py:348
+msgid "5 min"
+msgstr "5 分钟"
+
+#: src/event_dialog.py:349
+msgid "10 min"
+msgstr "10 分钟"
+
+#: src/event_dialog.py:350
+msgid "15 min"
+msgstr "15 分钟"
+
+#: src/event_dialog.py:351
+msgid "30 min"
+msgstr "30 分钟"
+
+#: src/event_dialog.py:352 src/settings_page.py:328 src/task_dialog.py:33
+msgid "1 heure"
+msgstr "1 小时"
+
+#: src/event_dialog.py:353 src/task_dialog.py:33
+msgid "1 jour"
+msgstr "1 天"
+
+#: src/event_dialog.py:375
+msgid "DESCRIPTION (optionnel)"
+msgstr "描述（可选）"
+
+#: src/event_dialog.py:402 src/tasks_page.py:487
+msgid "Dupliquer"
+msgstr "复制"
+
+#: src/event_dialog.py:405
+msgid "Crée une copie de cet événement, à la même date"
+msgstr "在同一天创建此日程的副本"
+
+#: src/event_dialog.py:410 src/event_view_dialog.py:109 src/tasks_page.py:501
+#: src/tasks_page.py:685
+msgid "Supprimer"
+msgstr "删除"
+
+#: src/event_dialog.py:447
+msgid "Aucune fin"
+msgstr "无结束"
+
+#: src/event_view_dialog.py:63
+msgid "de"
+msgstr "从"
+
+#: src/event_view_dialog.py:63 src/event_view_dialog.py:65
+msgid "à"
+msgstr "至"
+
+#: src/event_view_dialog.py:69
+msgid "jusqu'au"
+msgstr "直至"
+
+#: src/event_view_dialog.py:78
+#, python-brace-format
+msgid "Lieu : {location}"
+msgstr "地点：{location}"
+
+#: src/event_view_dialog.py:103
+msgid "Fermer"
+msgstr "关闭"
+
+#: src/event_view_dialog.py:115 src/tasks_page.py:494
+msgid "Modifier"
+msgstr "编辑"
+
+#: src/event_view_dialog.py:136
+msgid "Modifier une occurrence récurrente"
+msgstr "编辑重复实例"
+
+#: src/event_view_dialog.py:137
+msgid ""
+"Cet événement fait partie d'une série récurrente. Que veux-tu modifier ?"
+msgstr "此事件属于重复系列。你想修改什么？"
+
+#: src/event_view_dialog.py:165
+msgid "Supprimer une occurrence récurrente"
+msgstr "删除重复实例"
+
+#: src/event_view_dialog.py:166
+msgid ""
+"Cet événement fait partie d'une série récurrente. Que veux-tu supprimer ?"
+msgstr "此事件属于重复系列。你想删除什么？"
+
+#: src/ics_fetch.py:35
+#, python-brace-format
+msgid "redirection refusée vers un schéma non autorisé : {url}"
+msgstr "已拒绝重定向到不允许的协议：{url}"
+
+#: src/ics_fetch.py:43 src/subscribe_ical_dialog.py:106
+msgid "URL invalide : seuls http, https et webcal sont acceptés."
+msgstr "URL 无效：仅接受 http、https 和 webcal。"
+
+#: src/ics_fetch.py:52
+msgid "fichier trop volumineux"
+msgstr "文件过大"
+
+#: src/quick_add_dialog.py:21 src/quick_add_dialog.py:36 src/window.py:423
+msgid "Création rapide"
+msgstr "快速创建"
+
+#: src/quick_add_dialog.py:51 src/settings_page.py:396 src/task_dialog.py:103
+#: src/window.py:169
+msgid "Calendrier"
+msgstr "日历"
+
+#: src/quick_add_dialog.py:82 src/quick_add_dialog.py:100
+msgid "Texte non reconnu"
+msgstr "无法识别文本"
+
+#: src/reminder_daemon.py:93
+msgid "Reporter de 10 min"
+msgstr "10 分钟后提醒"
+
+#: src/reminder_daemon.py:94
+msgid "Ouvrir"
+msgstr "打开"
+
+#: src/reminder_daemon.py:199 src/reminder_daemon.py:516
+msgid "Événement"
+msgstr "事件"
+
+#: src/reminder_daemon.py:200
+msgid "Rappel reporté"
+msgstr "提醒已推迟"
+
+#: src/reminder_daemon.py:365 src/tasks_page.py:220 src/today_view.py:47
+#: src/today_view.py:199
+msgid "En retard"
+msgstr "已逾期"
+
+#: src/reminder_daemon.py:367
+msgid "Échéance aujourd'hui"
+msgstr "今天到期"
+
+#: src/reminder_daemon.py:369
+msgid "Échéance demain"
+msgstr "明天到期"
+
+#: src/reminder_daemon.py:370
+#, python-brace-format
+msgid "Échéance dans {n} jours"
+msgstr "{n} 天后到期"
+
+#: src/reminder_daemon.py:395
+msgid "Tâche"
+msgstr "任务"
+
+#: src/reminder_daemon.py:443
+#, python-brace-format
+msgid "Aujourd'hui : {e} événements, {t} tâches"
+msgstr "今天：{e} 个日程，{t} 个任务"
+
+#: src/reminder_daemon.py:454 src/settings_page.py:375
+msgid "Résumé du matin"
+msgstr "晨间摘要"
+
+#: src/reminder_daemon.py:499
+#, python-brace-format
+msgid "Dans {n} minutes"
+msgstr "{n} 分钟后"
+
+#: src/reminder_daemon.py:502
+msgid "Dans 30 minutes"
+msgstr "30 分钟后"
+
+#: src/reminder_daemon.py:505
+msgid "Dans 1 heure"
+msgstr "1 小时后"
+
+#: src/reminder_daemon.py:508
+msgid "Demain à la même heure"
+msgstr "明天同一时间"
+
+#. Titre
+#: src/settings_page.py:33 src/window.py:328
+msgid "Réglages"
+msgstr "设置"
+
+#: src/settings_page.py:58
+msgid "APPARENCE"
+msgstr "外观"
+
+#: src/settings_page.py:67
+msgid "Thème"
+msgstr "主题"
+
+#: src/settings_page.py:85
+msgid "Taille de la police"
+msgstr "字体大小"
+
+#: src/settings_page.py:88
+msgid "Taille du système"
+msgstr "系统大小"
+
+#: src/settings_page.py:95
+msgid "Taille du calendrier"
+msgstr "日历大小"
+
+#: src/settings_page.py:99
+msgid "Taille des textes du calendrier, en pourcentage du texte de l'application"
+msgstr "日历文字大小，按应用文字的百分比计算"
+
+#: src/settings_page.py:103
+msgid "Langue"
+msgstr "语言"
+
+#: src/settings_page.py:121
+msgid "Vue au démarrage"
+msgstr "启动视图"
+
+#: src/settings_page.py:124 src/window.py:407 src/window.py:571
+#: src/window.py:767 src/window.py:913 src/window.py:1064
+msgid "Agenda"
+msgstr "日程"
+
+#: src/settings_page.py:124 src/window.py:407 src/window.py:568
+#: src/window.py:767 src/window.py:909 src/window.py:1064
+msgid "Jour"
+msgstr "日"
+
+#. 3. Widget de droite : Recherche + Menu des vues
+#: src/settings_page.py:124 src/window.py:397 src/window.py:407
+#: src/window.py:574 src/window.py:767 src/window.py:917 src/window.py:1064
+msgid "Mois"
+msgstr "月"
+
+#: src/settings_page.py:124 src/window.py:407 src/window.py:565
+#: src/window.py:767 src/window.py:905 src/window.py:1064
+msgid "Semaine"
+msgstr "周"
+
+#: src/settings_page.py:146
+msgid "Opacité du verre"
+msgstr "玻璃不透明度"
+
+#: src/settings_page.py:180
+msgid "ICÔNE DE L'APPLICATION"
+msgstr "应用图标"
+
+#: src/settings_page.py:215
+msgid "Forcer le rafraîchissement du dock (redémarre dde-shell)"
+msgstr "强制刷新任务栏（重启 dde-shell）"
+
+#: src/settings_page.py:222
+msgid "Le changement s'applique immédiatement au lanceur et au dock."
+msgstr "更改会立即应用到启动器和任务栏。"
+
+#: src/settings_page.py:239
+msgid "DOCK"
+msgstr "DOCK"
+
+#: src/settings_page.py:246
+msgid "Widget du dock (horloge et calendrier)"
+msgstr "任务栏小部件（时钟和日历）"
+
+#: src/settings_page.py:258
+msgid ""
+"Affiche l'heure, la date et les événements du jour dans le dock Deepin. "
+"L'horloge Date et Heure de Deepin est masquée, puis remise à la "
+"désactivation. Le dock redémarre pour appliquer le changement."
+msgstr ""
+"在 Deepin 任务栏显示时间、日期和当天事件。小部件启用时隐藏 Deepin 的“日期和时"
+"间”时钟，关闭后恢复。任务栏会重启以应用更改。"
+
+#: src/settings_page.py:267
+msgid "Redémarrer le dock"
+msgstr "重启任务栏"
+
+#: src/settings_page.py:284
+msgid "SYNCHRONISATION"
+msgstr "同步"
+
+#: src/settings_page.py:293
+msgid "Récupérer les événements passés (jours)"
+msgstr "获取过去事件（天数）"
+
+#: src/settings_page.py:308
+msgid "Récupérer les événements futurs (jours)"
+msgstr "获取未来事件（天数）"
+
+#: src/settings_page.py:323
+msgid "Intervalle de synchro automatique"
+msgstr "自动同步间隔"
+
+#: src/settings_page.py:328 src/settings_page.py:361 src/task_dialog.py:32
+msgid "15 minutes"
+msgstr "15 分钟"
+
+#: src/settings_page.py:328
+msgid "2 heures"
+msgstr "2 小时"
+
+#: src/settings_page.py:328 src/settings_page.py:361 src/task_dialog.py:33
+msgid "30 minutes"
+msgstr "30 分钟"
+
+#: src/settings_page.py:328
+msgid "Jamais"
+msgstr "从不"
+
+#: src/settings_page.py:340
+msgid "Rappel des événements toute la journée"
+msgstr "全天事件提醒"
+
+#: src/settings_page.py:356
+msgid "Report d'un rappel"
+msgstr "稍后提醒时长"
+
+#: src/settings_page.py:361 src/task_dialog.py:32
+msgid "10 minutes"
+msgstr "10 分钟"
+
+#: src/settings_page.py:361 src/task_dialog.py:32
+msgid "5 minutes"
+msgstr "5 分钟"
+
+#: src/settings_page.py:382
+msgid "Une notification chaque matin avec les événements et les tâches du jour"
+msgstr "每天早晨通知当天的日程和任务"
+
+#: src/settings_page.py:390
+msgid "Page d'ouverture"
+msgstr "启动页面"
+
+#: src/settings_page.py:393
+msgid "Page affichée quand Luma démarre"
+msgstr "Luma 启动时显示的页面"
+
+#: src/settings_page.py:413
+msgid "CATÉGORIES"
+msgstr "类别"
+
+#: src/settings_page.py:464
+msgid "Supprimer la catégorie"
+msgstr "删除类别"
+
+#. Bouton ajouter catégorie
+#: src/settings_page.py:471
+msgid "+ Ajouter une catégorie"
+msgstr "+ 添加类别"
+
+#. Bouton Ajouter un compte
+#: src/settings_page.py:485
+msgid "+ Ajouter un compte"
+msgstr "+ 添加账户"
+
+#: src/settings_page.py:495
+msgid "Aucun compte configuré."
+msgstr "未配置任何账户。"
+
+#: src/settings_page.py:528
+msgid "Supprimer le compte"
+msgstr "删除账户"
+
+#. Bouton S'abonner à un .ics
+#: src/settings_page.py:576
+msgid "+ S'abonner à un calendrier (.ics)"
+msgstr "+ 订阅日历 (.ics)"
+
+#: src/settings_page.py:586 src/window_settings.py:23
+msgid "Exporter en .ics"
+msgstr "导出为 .ics"
+
+#: src/settings_page.py:590 src/window_settings.py:49 src/window_settings.py:63
+msgid "Importer un .ics"
+msgstr "导入 .ics"
+
+#: src/settings_page.py:607
+msgid "ABONNEMENTS .ICS"
+msgstr ".ICS 订阅"
+
+#: src/settings_page.py:640
+msgid "Supprimer l'abonnement"
+msgstr "删除订阅"
+
+#: src/settings_page.py:655
+msgid "RACCOURCIS CLAVIER"
+msgstr "键盘快捷键"
+
+#: src/settings_page.py:661
+msgid "Rechercher"
+msgstr "搜索"
+
+#: src/settings_page.py:662
+msgid "Revenir à aujourd'hui"
+msgstr "回到今天"
+
+#: src/settings_page.py:663
+msgid "Vue Mois"
+msgstr "月视图"
+
+#: src/settings_page.py:664
+msgid "Vue Semaine"
+msgstr "周视图"
+
+#: src/settings_page.py:665
+msgid "Vue Jour"
+msgstr "日视图"
+
+#: src/settings_page.py:666
+msgid "Période précédente / suivante"
+msgstr "上一期 / 下一期"
+
+#: src/settings_page.py:667
+msgid "Effacer la recherche"
+msgstr "清除搜索"
+
+#: src/settings_page.py:698
+msgid "Aucun journal pour le moment."
+msgstr "暂无日志。"
+
+#: src/settings_page.py:712
+msgid "Journal de Luma"
+msgstr "Luma 日志"
+
+#. 4. Description
+#: src/settings_page.py:773
+msgid ""
+"Un calendrier moderne pour Deepin.\n"
+"Spécialement développé pour Deepin Linux."
+msgstr ""
+"一个为深度操作系统设计的现代日历。\n"
+"专为 Deepin Linux 开发。"
+
+#: src/settings_page.py:811
+msgid "Signaler un bug"
+msgstr "报告错误"
+
+#: src/settings_page.py:812
+msgid "Discussion"
+msgstr "讨论"
+
+#: src/settings_page.py:813
+msgid "Journal des modifications"
+msgstr "更新日志"
+
+#: src/settings_page.py:814
+msgid "Site web"
+msgstr "网站"
+
+#: src/settings_page.py:831
+msgid "Voir le journal"
+msgstr "查看日志"
+
+#: src/subscribe_ical_dialog.py:29
+msgid "S'abonner à un calendrier (.ics)"
+msgstr "订阅日历 (.ics)"
+
+#. Nom
+#: src/subscribe_ical_dialog.py:34
+msgid "NOM DU CALENDRIER"
+msgstr "日历名称"
+
+#: src/subscribe_ical_dialog.py:36
+msgid "Ex: Vacances scolaires"
+msgstr "例如：学校假期"
+
+#. URL
+#: src/subscribe_ical_dialog.py:40
+msgid "URL DU FICHIER .ics"
+msgstr ".ics 文件 URL"
+
+#: src/subscribe_ical_dialog.py:42
+msgid "https://exemple.com/calendrier.ics"
+msgstr "https://exemple.com/calendrier.ics"
+
+#. Bouton pour créer une nouvelle rubrique
+#: src/subscribe_ical_dialog.py:53
+msgid "+ Créer une nouvelle rubrique"
+msgstr "+ 创建新栏目"
+
+#: src/subscribe_ical_dialog.py:73 src/subscribe_ical_dialog.py:136
+msgid "S'abonner"
+msgstr "订阅"
+
+#: src/subscribe_ical_dialog.py:103
+msgid "Veuillez remplir tous les champs."
+msgstr "请填写所有字段。"
+
+#: src/subscribe_ical_dialog.py:110
+msgid "Vérification..."
+msgstr "正在验证..."
+
+#: src/subscribe_ical_dialog.py:117
+msgid "Le fichier ne semble pas être un calendrier .ics valide."
+msgstr "该文件似乎不是有效的 .ics 日历文件。"
+
+#: src/subscribe_ical_dialog.py:122
+#, python-brace-format
+msgid "Impossible de télécharger le fichier : {err}"
+msgstr "无法下载文件：{err}"
+
+#: src/sync_engine.py:560
+msgid "Personnel"
+msgstr "个人"
+
+#: src/sync_engine.py:561
+msgid "Travail"
+msgstr "工作"
+
+#: src/sync_engine.py:562
+msgid "Autre"
+msgstr "其他"
+
+#: src/sync_engine.py:863
+msgid "Abonnements .ics"
+msgstr ".ics 订阅"
+
+#: src/sync_engine.py:986
+msgid "(conflit)"
+msgstr "（冲突）"
+
+#: src/sync_engine.py:1062 src/tasks_page.py:300 src/tasks_page.py:376
+#: src/tasks_page.py:678 src/tasks_page.py:714 src/tasks_page.py:741
+#: src/today_view.py:350 src/today_view.py:372
+msgid "Sans titre"
+msgstr "无标题"
+
+#: src/task_dialog.py:23 src/tasks_page.py:463
+msgid "Basse"
+msgstr "低"
+
+#: src/task_dialog.py:23 src/tasks_page.py:463
+msgid "Haute"
+msgstr "高"
+
+#: src/task_dialog.py:23 src/tasks_page.py:463
+msgid "Normale"
+msgstr "普通"
+
+#: src/task_dialog.py:27
+msgid "Chaque semaine"
+msgstr "每周"
+
+#: src/task_dialog.py:28
+msgid "Chaque mois"
+msgstr "每月"
+
+#: src/task_dialog.py:32
+msgid "Aucun"
+msgstr "无"
+
+#: src/task_dialog.py:42 src/task_dialog.py:55
+msgid "Modifier la tâche"
+msgstr "编辑任务"
+
+#: src/task_dialog.py:42 src/task_dialog.py:55
+msgid "Nouvelle tâche"
+msgstr "新任务"
+
+#: src/task_dialog.py:61
+msgid "Titre de la tâche"
+msgstr "任务标题"
+
+#: src/task_dialog.py:66
+msgid "Description (facultatif)"
+msgstr "描述（可选）"
+
+#: src/task_dialog.py:75
+msgid "Avoir une échéance"
+msgstr "设置截止日期"
+
+#: src/task_dialog.py:91 src/tasks_page.py:394
+msgid "Priorité"
+msgstr "优先级"
+
+#: src/task_dialog.py:94
+msgid "Par exemple : Travail, Maison"
+msgstr "例如：工作、家庭"
+
+#: src/task_dialog.py:95
+msgid "Catégories"
+msgstr "分类"
+
+#: src/task_dialog.py:97
+msgid "Répétition"
+msgstr "重复"
+
+#: src/task_dialog.py:99
+msgid "Rappel"
+msgstr "提醒"
+
+#. Résultats de recherche dans les tâches
+#: src/tasks_page.py:55 src/window.py:144 src/window.py:199
+msgid "Tâches"
+msgstr "任务"
+
+#: src/tasks_page.py:63
+msgid "+ Nouvelle tâche"
+msgstr "+ 新任务"
+
+#: src/tasks_page.py:73
+msgid "Ajouter une tâche, par ex. « Essai vendredi 17h »"
+msgstr "添加任务，例如“周五 17 点测试”"
+
+#: src/tasks_page.py:81 src/tasks_page.py:295
+msgid "Tous les calendriers"
+msgstr "所有日历"
+
+#: src/tasks_page.py:82
+msgid "Filtrer par calendrier"
+msgstr "按日历筛选"
+
+#: src/tasks_page.py:86 src/today_view.py:49
+msgid "Cette semaine"
+msgstr "本周"
+
+#: src/tasks_page.py:86
+msgid "Toutes les dates"
+msgstr "所有日期"
+
+#: src/tasks_page.py:87
+msgid "Ce mois"
+msgstr "本月"
+
+#: src/tasks_page.py:88
+msgid "Filtrer par période"
+msgstr "按时间段筛选"
+
+#: src/tasks_page.py:223
+msgid "Les prochains 7 jours"
+msgstr "未来 7 天"
+
+#: src/tasks_page.py:224
+msgid "Plus tard"
+msgstr "以后"
+
+#: src/tasks_page.py:225
+msgid "Pas de date"
+msgstr "无日期"
+
+#: src/tasks_page.py:257
+msgid "Terminées"
+msgstr "已完成"
+
+#: src/tasks_page.py:262
+msgid "Aucune tâche pour le moment."
+msgstr "暂无任务。"
+
+#: src/tasks_page.py:271
+#, python-brace-format
+msgid "À faire : {n}"
+msgstr "待办：{n}"
+
+#: src/tasks_page.py:273
+msgid "Tout est fait."
+msgstr "每周"
+
+#: src/tasks_page.py:370
+msgid "Marquer comme terminée"
+msgstr "标记为完成"
+
+#: src/tasks_page.py:400
+msgid "Tâche récurrente"
+msgstr "重复任务"
+
+#: src/tasks_page.py:435
+#, python-brace-format
+msgid "{n} sous-tâche(s)"
+msgstr "{n} 个子任务"
+
+#: src/tasks_page.py:470
+msgid "Plus d'actions"
+msgstr "更多操作"
+
+#: src/tasks_page.py:480
+msgid "+ Sous-tâche"
+msgstr "+ 子任务"
+
+#: src/tasks_page.py:533
+msgid "hier"
+msgstr "昨天"
+
+#: src/tasks_page.py:535
+msgid "aujourd'hui"
+msgstr "今天"
+
+#: src/tasks_page.py:537
+msgid "demain"
+msgstr "明天"
+
+#: src/tasks_page.py:552
+msgid "Tâche terminée, confirmée par le serveur."
+msgstr "任务已完成，服务器已确认。"
+
+#: src/tasks_page.py:553
+msgid "Tâche rouverte, confirmée par le serveur."
+msgstr "任务已重新打开，服务器已确认。"
+
+#: src/tasks_page.py:557
+msgid "Le serveur n'a pas accepté le changement"
+msgstr "服务器未接受更改"
+
+#: src/tasks_page.py:558
+msgid "Tâche non mise à jour"
+msgstr "任务未更新"
+
+#: src/tasks_page.py:574 src/tasks_page.py:591 src/tasks_page.py:610
+#: src/tasks_page.py:710 src/tasks_page.py:737
+msgid "Aucun calendrier"
+msgstr "没有日历"
+
+#: src/tasks_page.py:580 src/tasks_page.py:723 src/tasks_page.py:770
+msgid "Tâche non créée"
+msgstr "任务未创建"
+
+#: src/tasks_page.py:585 src/tasks_page.py:774
+msgid "Tâche créée"
+msgstr "任务已创建"
+
+#: src/tasks_page.py:637
+msgid "Vérification sur le serveur…"
+msgstr "正在检查服务器…"
+
+#: src/tasks_page.py:672
+msgid "Modification confirmée par le serveur."
+msgstr "服务器已确认修改。"
+
+#: src/tasks_page.py:673
+msgid "Le serveur n'a pas accepté la modification"
+msgstr "服务器未接受修改"
+
+#: src/tasks_page.py:674
+msgid "Tâche non modifiée"
+msgstr "任务未更新"
+
+#: src/tasks_page.py:681
+msgid "Supprimer la tâche ?"
+msgstr "删除任务？"
+
+#: src/tasks_page.py:682
+#, python-brace-format
+msgid "« {title} » sera supprimée du calendrier et de vos autres appareils."
+msgstr "“{title}”将从日历和其他设备中删除。"
+
+#: src/tasks_page.py:701
+msgid "Suppression confirmée par le serveur. Ctrl+Z pour annuler."
+msgstr "服务器已确认删除。按 Ctrl+Z 撤销。"
+
+#: src/tasks_page.py:702
+msgid "Le serveur n'a pas accepté la suppression"
+msgstr "服务器未接受删除"
+
+#: src/tasks_page.py:703
+msgid "Tâche non supprimée"
+msgstr "任务未删除"
+
+#: src/tasks_page.py:726
+msgid "Tâche dupliquée"
+msgstr "任务已复制"
+
+#: src/tasks_page.py:732
+msgid "Rien à annuler"
+msgstr "没有可撤销的操作"
+
+#: src/tasks_page.py:750
+msgid "Tâche non recréée"
+msgstr "任务未恢复"
+
+#: src/tasks_page.py:753
+msgid "Tâche restaurée"
+msgstr "任务已恢复"
+
+#: src/today_view.py:43
+msgid "Événements du jour"
+msgstr "今日日程"
+
+#: src/today_view.py:45
+msgid "Tâches du jour"
+msgstr "今日任务"
+
+#: src/today_view.py:80
+msgid "+ Événement"
+msgstr "+ 日程"
+
+#: src/today_view.py:83
+msgid "Créer un événement à la date du jour"
+msgstr "为今天创建日程"
+
+#: src/today_view.py:87
+msgid "+ Tâche"
+msgstr "+ 任务"
+
+#: src/today_view.py:90
+msgid "Créer une tâche pour aujourd'hui"
+msgstr "为今天创建任务"
+
+#: src/today_view.py:274
+msgid "Rien aujourd'hui."
+msgstr "今天没有内容。"
+
+#: src/today_view.py:285
+msgid "Rien à faire aujourd'hui."
+msgstr "今天没有要做的事。"
+
+#: src/today_view.py:286
+#, python-brace-format
+msgid "{done} sur {total}"
+msgstr "{done} / {total}"
+
+#: src/today_view.py:297
+msgid "Rien en retard."
+msgstr "没有逾期任务。"
+
+#: src/today_view.py:311
+msgid "Événements"
+msgstr "日程"
+
+#: src/today_view.py:312
+msgid "Tâches à faire"
+msgstr "待办任务"
+
+#: src/views_drag.py:122
+msgid "Redimensionner une occurrence récurrente"
+msgstr "调整重复实例大小"
+
+#: src/views_drag.py:123
+msgid "Cet événement fait partie d'une série. Que veux-tu redimensionner ?"
+msgstr "此事件属于一个系列。你想调整什么的大小？"
+
+#: src/window.py:135
+msgid "Rechercher..."
+msgstr "搜索..."
+
+#: src/window.py:236
+msgid "MES CALENDRIERS"
+msgstr "我的日历"
+
+#. Bouton Synchroniser
+#: src/window.py:282
+msgid "Synchroniser maintenant"
+msgstr "立即同步"
+
+#: src/window.py:342
+msgid "À propos"
+msgstr "关于"
+
+#: src/window.py:690
+msgid "Aucun calendrier visible"
+msgstr "没有可见的日历"
+
+#: src/window.py:736
+msgid "Icône de l'application mise à jour"
+msgstr "应用图标已更新"
+
+#: src/window.py:1037
+msgid "Synchronisation des calendriers..."
+msgstr "正在同步日历..."
+
+#: src/window.py:1053 src/window.py:1102
+msgid "Synchronisation terminée !"
+msgstr "同步完成！"
+
+#: src/window.py:1056 src/window.py:1096
+#, python-brace-format
+msgid "Erreur de synchronisation : {err}"
+msgstr "同步错误：{err}"
+
+#: src/window.py:1271
+#, python-brace-format
+msgid "{n} tâche(s)"
+msgstr "{n} 个任务"
+
+#: src/window_settings.py:36
+#, python-brace-format
+msgid "Export terminé : {n} événement(s)"
+msgstr "导出完成：{n} 个事件"
+
+#: src/window_settings.py:38
+#, python-brace-format
+msgid "Export impossible : {err}"
+msgstr "无法导出：{err}"
+
+#: src/window_settings.py:43
+msgid "Aucun calendrier modifiable"
+msgstr "没有可编辑的日历"
+
+#: src/window_settings.py:50
+msgid "Calendrier de destination :"
+msgstr "目标日历："
+
+#: src/window_settings.py:78
+#, python-brace-format
+msgid "Fichier .ics illisible : {err}"
+msgstr "无法读取 .ics 文件：{err}"
+
+#: src/window_settings.py:87
+#, python-brace-format
+msgid "Import terminé : {ok} importé(s), {failed} échec(s)"
+msgstr "导入完成：成功 {ok} 个，失败 {failed} 个"
+
+#: src/window_settings.py:205
+msgid "Redémarrer Luma ?"
+msgstr "重启 Luma？"
+
+#: src/window_settings.py:206
+msgid "Le changement de langue nécessite un redémarrage de l'application."
+msgstr "更改语言需要重新启动应用程序。"
+
+#: src/window_settings.py:275 src/window_settings.py:311
+msgid "Application au dock…"
+msgstr "应用到任务栏…"
+
+#: src/window_settings.py:292
+#, python-brace-format
+msgid "Installation impossible : {err}"
+msgstr "无法安装：{err}"
+
+#: src/window_settings.py:293
+#, python-brace-format
+msgid "Désinstallation impossible : {err}"
+msgstr "无法卸载：{err}"
+
+#: src/window_settings.py:307
+msgid "Dock redémarré"
+msgstr "任务栏已重启"
+
+#: src/window_settings.py:353
+#, python-brace-format
+msgid "Supprimer la catégorie '{name}' ?"
+msgstr "删除类别 '{name}'？"
+
+#: src/window_settings.py:354
+msgid ""
+"Les calendriers associés à cette catégorie seront réassignés à la première "
+"catégorie disponible. Les événements ne seront pas supprimés."
+msgstr "与此类别关联的日历将重新分配给第一个可用的类别。事件不会被删除。"
+
+#: src/window_settings.py:384
+#, python-brace-format
+msgid "Supprimer l'abonnement '{name}' ?"
+msgstr "删除订阅 '{name}'？"
+
+#: src/window_sidebar.py:21
+#, python-brace-format
+msgid "Dernière synchro : {date}"
+msgstr "上次同步：{date}"
+
+#: src/window_sidebar.py:23
+msgid "Jamais synchronisé"
+msgstr "从未同步"
+
+#: src/window_sidebar.py:25
+#, python-brace-format
+msgid "⚠ {name} : {err}"
+msgstr "⚠ {name}：{err}"
+
+#. Utilise la nouvelle classe CSS
+#: src/window_sidebar.py:208
+msgid "Changer la couleur"
+msgstr "更改颜色"
+
+#: src/window_sidebar.py:295
+#, python-brace-format
+msgid "Supprimer le compte '{name}' ?"
+msgstr "删除账户 '{name}'？"
+
+#: src/window_sidebar.py:296
+msgid ""
+"Tous les calendriers et événements de ce compte seront retirés de Luma. Les "
+"données sur le serveur ne seront pas affectées."
+msgstr "此账户的所有日历和事件将从 Luma 中移除。服务器上的数据不会受到影响。"
+
+#~ msgid "Tâche non envoyée au serveur"
+#~ msgstr "任务未发送到服务器"
+
+#~ msgid "Automatique"
+#~ msgstr "自动"
+
+#~ msgid "Clair"
+#~ msgstr "浅色"
+
+#~ msgid "Sombre"
+#~ msgstr "深色"
+
+#~ msgid "Coati"
+#~ msgstr "Coati"
+
+#~ msgid "Glass"
+#~ msgstr "Glass"
+
+#~ msgid "Pro"
+#~ msgstr "Pro"
+
+msgid "Heure"
+msgstr "时间"
+
+msgid "Notifications des événements"
+msgstr "事件通知"
+
+msgid "Recevoir une notification à chaque rappel d'événement"
+msgstr "每个事件提醒都会收到通知"
+
+msgid "Notifications des tâches"
+msgstr "任务通知"
+
+msgid "Recevoir une notification à chaque rappel de tâche"
+msgstr "每个任务提醒都会收到通知"
+
+msgid "GÉNÉRAL"
+msgstr "通用"
+
+msgid "NOTIFICATIONS"
+msgstr "通知"
+
+msgid "COMPTES ET CALENDRIERS"
+msgstr "账户和日历"
+
+msgid "Ajouter une description..."
+msgstr "添加描述..."

@@ -1,0 +1,82 @@
+#!/usr/bin/make -f
+
+export PYBUILD_DISABLE=1
+
+DEST = debian/coati-luma
+APPDIR = $(DEST)/usr/share/coati-luma
+ICONDIR = $(DEST)/usr/share/icons/hicolor/512x512/apps
+
+%:
+	dh $@ --with python3
+
+# Pas de compilation Python : on copie les sources telles quelles
+override_dh_auto_build:
+
+override_dh_auto_test:
+
+override_dh_auto_clean:
+
+override_dh_auto_install:
+	# --- 1. Code source ---
+	mkdir -p $(APPDIR)
+	cp -r src/. $(APPDIR)/
+	# On ne livre pas les .po ni les caches Python
+	find $(APPDIR) -name '*.po' -delete
+	find $(APPDIR) -name '__pycache__' -type d -exec rm -rf {} +
+	find $(APPDIR) -name '*.pyc' -delete
+	rm -rf $(APPDIR)/tests
+	rm -f $(APPDIR)/migrate_allday.py
+
+	# --- 1ter. Icônes SVG fournies avec l'application ---
+	mkdir -p $(APPDIR)/assets
+	cp -r assets/. $(APPDIR)/assets/
+
+	# --- 1bis. Bibliothèques Python embarquées (caldav, icalendar, ...) ---
+	mkdir -p $(APPDIR)/vendor
+	cp -r vendor/. $(APPDIR)/vendor/
+	find $(APPDIR)/vendor -name '__pycache__' -type d -exec rm -rf {} +
+	find $(APPDIR)/vendor -name '*.pyc' -delete
+
+	# --- 2. Traductions : compilation depuis src/locale/ ---
+	for podir in src/locale/*/LC_MESSAGES; do \
+		lang=$$(basename $$(dirname $$podir)); \
+		po=$$podir/coati-luma.po; \
+		if [ -f "$$po" ]; then \
+			mkdir -p $(APPDIR)/locale/$$lang/LC_MESSAGES; \
+			msgfmt --output-file=$(APPDIR)/locale/$$lang/LC_MESSAGES/coati-luma.mo "$$po"; \
+			echo "  i18n: $$lang compilé"; \
+		fi; \
+	done
+
+	# --- 3. Lanceur ---
+	mkdir -p $(DEST)/usr/bin
+	printf '%s\n' '#!/bin/sh' 'cd /usr/share/coati-luma' 'exec python3 main.py "$$@"' \
+		> $(DEST)/usr/bin/coati-luma
+	chmod 755 $(DEST)/usr/bin/coati-luma
+
+	# --- 4. Icônes (variantes PNG + alias par défaut) ---
+	for name in luma luma-2 luma-3 luma-plain; do \
+		install -Dm644 src/data/$$name.png $(ICONDIR)/$$name.png || exit 1; \
+	done
+
+	# Alias historique : coati.luma = variante par défaut
+	install -Dm644 src/data/luma.png $(ICONDIR)/coati.luma.png
+
+	# --- 5. .desktop ---
+	mkdir -p $(DEST)/usr/share/applications
+	cp src/data/coati-luma.desktop $(DEST)/usr/share/applications/
+
+	# --- 6. Widget du dock (applet dde-shell, installé par les réglages) ---
+	mkdir -p $(APPDIR)/dock-plugin
+	cp -r dock-plugin/package $(APPDIR)/dock-plugin/
+
+	# --- 7. Service systemd utilisateur (daemon de rappels) ---
+	mkdir -p $(DEST)/usr/lib/systemd/user
+	cp src/luma-reminder.service $(DEST)/usr/lib/systemd/user/
+	chmod 644 $(DEST)/usr/lib/systemd/user/luma-reminder.service
+	chmod 755 $(APPDIR)/reminder_daemon.py
+
+override_dh_fixperms:
+	dh_fixperms
+	chmod 755 $(DEST)/usr/bin/coati-luma
+	chmod 755 $(APPDIR)/reminder_daemon.py

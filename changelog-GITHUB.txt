@@ -1,0 +1,147 @@
+coati-luma v1.3.0
+
+  * Qt 6 (PyQt6):
+    - The whole interface moves from GTK 4 / Libadwaita to Qt 6
+      (PyQt6). The application no longer needs PyGObject or GTK.
+    - Same pages and tools: Today, Month, Week, Day, Agenda, Tasks,
+      Settings, About, event and task dialogs, quick add, search,
+      drag and drop, reminders, log, themes and luma:// links.
+  * Deepin style:
+    - Uses the official Deepin style "chameleon" (dde-qt6integration)
+      for buttons, switches, sliders, entries and dialogs.
+    - Falls back to Fusion when chameleon is not installed.
+    - The accent color and the dark mode still follow the Deepin theme.
+    - The sidebar icons are SVG files shipped with Luma (assets/),
+      tinted to the current theme: no dependency on the installed icon
+      theme.
+    - A compact mini calendar replaces the large one in the sidebar;
+      it shows six weeks and the selected day.
+    - Deepin 25 look for buttons, switches, entries and dropdowns:
+      8 px rounded buttons, rounded-rectangle switches, compact fields
+      and disabled states.
+    - The Settings page uses two columns; the Appearance gallery spans
+      the full width.
+  * Wayland and Treeland:
+    - Native Qt 6 Wayland support; no X11-only window placement.
+    - One instance only (QLocalServer); a second launch sends its
+      request (luma:// link, day, today, snooze) to the open window.
+    - Desktop file name and StartupWMClass match between the launcher,
+      the dock widget and the window.
+    - The Deepin dock widget (dde-shell, Qt 6 QML) is kept.
+    - The Glass theme uses the real background blur: the KWin X11
+      property on X11, and the DTK DPlatformHandle on Treeland. The
+      window title bar and normal move stay in place.
+    - On Treeland, the system font size is read from the Deepin
+      appearance settings (qt-theme.ini, then dde-dconfig), so the text
+      matches the desktop size.
+  * Interface:
+    - Dropdown lists fit their visible rows: no empty band under the
+      last item.
+    - The Agenda view has wider left and right margins, so the page is
+      clearer.
+    - Font size choices are in pixels, like the system size: 16 px gives
+      the same text size as the desktop, and the system entry shows the
+      detected size.
+    - Application icon: four PNG variants in Settings: Défaut (luma.png),
+      Variante 1 (luma-2.png), Variante 2 (luma-3.png) and Détouré
+      (luma-plain.png). The dock alias coati.luma.png follows the choice.
+  * Packaging:
+    - Depends on python3-pyqt6, python3-pyqt6.qtsvg,
+      dde-qt6integration and qt6-wayland; recommends libsecret-tools
+      for the keyring (a 0600 file is used otherwise).
+    - Sidebar SVG assets are installed in /usr/share/coati-luma/assets.
+
+coati-luma v1.2.0
+
+  * Tasks (VTODO):
+    - "Tâches" sits under "Calendrier" in the sidebar.
+    - Luma reads the tasks of the CalDAV calendars and shows them on the
+      page: check box, title, description and due date.
+    - Tasks are grouped by date: En retard, Aujourd'hui, Demain,
+      Les prochains 7 jours, Plus tard, Pas de date, Terminées.
+    - "+ Nouvelle tâche" opens a dialog. The quick field creates a task
+      from a sentence like "Essai vendredi 17h".
+    - Each task has a menu to edit or delete it. Double-click also edits.
+    - The check box writes STATUS:COMPLETED to the server, reads the task
+      back and reports when the server keeps the old state.
+    - A task carries a priority, categories, a repeat rule, a reminder and
+      a parent task; sub-tasks sit under their parent.
+    - Checking a repeating task moves its due date to the next occurrence.
+    - A task created offline goes to the server on the next sync.
+    - The page filters by calendar and by period; the search also finds
+      tasks.
+    - Duplicate a task; Ctrl+Z brings the last deleted task back.
+    - Wider, shorter task dialog: the fields on the left, the due date on
+      the right.
+    - A due date can carry a time: a switch, then one counter for the hour
+      and one for the minutes, so nothing is typed. The time goes into the
+      task, shows in the list, drives its reminder and turns the badge red
+      once it has passed.
+    - A due date on a task that already has a start date is now accepted
+      by the server: DUE takes the same type as DTSTART (date, or date and
+      time). A due date before the start date moves the start date.
+    - A task with no server address, or whose calendar is gone, can be
+      edited and deleted.
+  * Today page:
+    - "Aujourd'hui" is a dashboard: events of the day, tasks of the day,
+      overdue tasks and this week, in four cards.
+    - "+ Événement" and "+ Tâche" buttons, and the Luma picture in the
+      header.
+    - A task is checked straight from its card; the counter shows
+      "2 sur 5".
+    - Each card shows its own picture, in the bottom right corner.
+    - A click on an event opens its card, to modify or delete it.
+    - Each card opens its page: events (Jour), tasks, and overdue.
+    - "Cette semaine" holds two small cards, one for the week events and
+      one for the week tasks, each with a big number. A click on one of
+      them opens the week view or the Tâches page.
+    - The sidebar icon of "Aujourd'hui" is a house.
+    - "Aujourd'hui" comes first in the sidebar and opens at start.
+    - A "Page d'ouverture" setting chooses between Aujourd'hui and
+      Calendrier.
+  * Events:
+    - Duplicate an event from its dialog, on the same date.
+  * Reminders:
+    - Reminders 5, 10 and 15 minutes before an event.
+    - Snooze duration setting (5, 10, 15 or 30 minutes).
+    - The dock shows a bubble when a task reminder is due.
+    - A task reminder sends a notification at its due time.
+    - Two switches turn the notifications on or off: one for the calendar,
+      one for the tasks.
+    - "Ouvrir" on a notification brings Luma to the front at once. It also
+      starts Luma when the window is closed.
+    - The morning summary lists the events and the tasks of the day, with a
+      switch in the preferences.
+  * Quick add:
+    - New toolbar button: type "Déjeuner demain 12h" and Luma creates the
+      event, with a preview and a calendar choice.
+    - Ctrl+Alt+N opens the quick add while Luma has the focus.
+  * Data and log:
+    - Back up config.json, events_cache.json, calendars.json and
+      accounts.json once a day, keep the last three copies.
+    - Offline: keep an event created without a server URL until a sync
+      succeeds after its creation.
+    - Edit conflict: the server version wins and the local version is kept
+      as a copy titled "... (conflit)".
+    - "Voir le journal" in À propos shows the log of Luma.
+  * Dock widget:
+    - The popup lists the next 7 days that have events.
+    - A reminder bubble shows the event title and time, with a "Reporter"
+      button.
+  * Interface:
+    - The whole application uses the system font. The size follows the
+      system until the user picks one (9 to 16 pt) in the settings.
+    - "Taille du calendrier" setting (100, 90, 80 or 70 % of the
+      application text) for the month grid, the week and day views, the
+      event pills and the mini calendar.
+    - Deepin 25 switches and slider: 50 x 24 track, round grey handle,
+      accent when active, dashed groove on the slider.
+    - In the week and day views, the event title sits under the times.
+    - Calendar categories sit under "Calendrier"; "Tâches" comes after
+      them.
+    - The last sync line is centered under the sync button.
+    - "Voir le journal" in À propos opens the log dialog again: header
+      bar with the title, close cross, "Fermer" button, larger size and a
+      rounded text area in monospace.
+    - F11 opens the Day view in full screen.
+    - Search ignores accents.
